@@ -1,0 +1,2 @@
+- [deep learning course](https://www.youtube.com/watch?v=VyWAvY2CF9c)
+- [building a neural network](https://www.youtube.com/watch?v=w8yWXqWQYmU)
