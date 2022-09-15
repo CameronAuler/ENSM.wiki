@@ -1,0 +1,1 @@
+[log monitoring strategy](https://security.stackexchange.com/questions/249365/can-siems-correlate-logs-from-different-sources)
