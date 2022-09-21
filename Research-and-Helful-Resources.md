@@ -1,2 +1,4 @@
+- [Python Neural Networks](https://learning-oreilly-com.cobalt.champlain.edu/library/view/neural-network-projects/9781789138900/)
+- [Neural Networks and Deep Learning](https://learning-oreilly-com.cobalt.champlain.edu/library/view/neural-networks-and/9781492037354/)
 - [deep learning course](https://www.youtube.com/watch?v=VyWAvY2CF9c)
 - [building a neural network](https://www.youtube.com/watch?v=w8yWXqWQYmU)
