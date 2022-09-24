@@ -1,5 +1,4 @@
-
- - lab environment set up (machines and networks) 2 vyos firewall 2 kali linux systems CentOS windows server Ubuntu and windows workstation
+ENVIRONMENT SET UP:
 
 | OS | Service | 
 | ---- | ---- | 
