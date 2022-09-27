@@ -9,4 +9,5 @@ The phases for the development of this project are as follows . . .
 | SIEM Development |  |  |
 | AI Development |  |  |
 | UI Development |  |  |
+| Integration |  |  |
 | Testing |  |  |
