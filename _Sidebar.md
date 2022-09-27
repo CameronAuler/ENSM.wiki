@@ -4,7 +4,7 @@
 ### Design Projects
 
 ### Books & Courses
-- [[ Research and Helful Resources ]]
+- [[ Research and Helpful Resources ]]
 
 ### Research
 
