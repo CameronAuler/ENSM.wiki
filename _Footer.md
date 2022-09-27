@@ -1,4 +1,4 @@
-Team of Developers .  . .
+### Team of Developers . . .
 ***
-Cameron Auler
-Sam Guinther
+- Cameron Auler
+- Sam Guinther
