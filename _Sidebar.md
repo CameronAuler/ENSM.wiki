@@ -2,10 +2,10 @@
 
 ## Research & Design
 ### Design Projects
-[[Research &amp; Design Project 1]]
+[[Research and Design Project 1]]
 
 ### Books & Courses
-- [[ Research & Helpful Resources ]]
+- [[ Research and Helpful Resources ]]
 
 ### Research
 - [[ SIEM Development ]]
