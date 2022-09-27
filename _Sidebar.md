@@ -16,4 +16,7 @@
 
 ## UI Development
 
+## Software Integration
+- [[ SIEM, AI, and UI Integration ]]
+
 ## Testing
