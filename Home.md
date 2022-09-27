@@ -2,13 +2,14 @@ The ENSM project was started in order to integrate artificial intelligence into 
 
 ENSM will be using Python 3 complemented by React and FastAPI for the user interface and Tensorflow configured with Kera for the artificial intelligence aspect of the project. When selecting the tools we will be using for the UI, we chose React because it provides maximum customizability for interface design and it is compatible with many different platforms providing future opportunities to expand platforms. For the sake of simplicity, we chose Tensorflow because while it is a less complex and customizable utility it is user-friendly which will be helpful for our first AI project.
 
-- Using react with fastAPI
-- Network monitoring, logging, and threat analysis
-
-- SIEM
-- AI
-- UI
-- Testing
+The phases for the development of this project are as follows . . .
+| Phase | Description | Project Link |
+| ----- | ----------- | ------------ |
+| Research & Design |  |  |
+| SIEM Development |  |  |
+| AI Development |  |  |
+| UI Development |  |  |
+| Testing |  |  |
 
 Pages:
 * [Artificial Intelligence Integration](https://github.com/CameronAuler/ENSM/wiki/Artificial-Inteligence-Integration)
