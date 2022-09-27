@@ -9,7 +9,7 @@
 
 ### Research
 - [[ SIEM Development ]]
-- [[ Python Programming Security ]]
+- [[ Python Programming Security and Performance ]]
 ## Siem Development
 
 ## AI Development
