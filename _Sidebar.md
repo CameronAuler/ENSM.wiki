@@ -3,6 +3,9 @@
 ## Research & Design
 ### Design Projects
 
+### Books & Courses
+- [[ Research and Helful Resources ]]
+
 ### Research
 
 ## Siem Development
