@@ -1,3 +1,3 @@
-### Team of Developers . . .
+## Developers
 - Cameron Auler
 - Sam Guinther
