@@ -7,7 +7,7 @@
 - [[ Research and Helpful Resources ]]
 
 ### Research
-
+- [[ SIEM Development ]]
 ## Siem Development
 
 ## AI Development
