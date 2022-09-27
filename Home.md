@@ -6,8 +6,8 @@ ENSM will be using Python 3 complemented by React and FastAPI for the user inter
 | Phase | Description |
 | ----- | ----------- |
 | Research & Design | Researching AI Deep Learning, Advanced Python, React, and FastAPI, the development of a SIEM, and the development of an AI model. Designing the project, in what steps the project will be done, how the user will interact with ENSM, and how the ENSM will operate. |
-| SIEM Development |  |
-| AI Development |  |
-| UI Development |  |
-| Integration |  |
-| Testing |  |
+| SIEM Development | Developing the client-to-server connection needed to send logs and other data, the actual transfer of data between machines, the collection of data from a client, and the processing of that data. |
+| AI Development | Developing an AI model that analyzes the incoming data and assesses it to determine potential security threats. |
+| UI Development | Developing a clean and user-friendly UI that allows users to parse through log/network data, understand the AI assessments, and react in a timely manner to any potential security threats. |
+| Integration | Combining all of these project aspects into one piece of software. |
+| Testing | Testing the software to make sure it satisfies security and functionality standards as well as our own. |
