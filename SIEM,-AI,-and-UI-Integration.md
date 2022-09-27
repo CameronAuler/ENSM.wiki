@@ -1,0 +1,1 @@
+This is the page where software integration will be explained.
