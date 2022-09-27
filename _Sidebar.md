@@ -2,7 +2,7 @@
 
 ## Research & Design
 ### Design Projects
-[[Research & Design Project 1]]
+[[Research &amp; Design Project 1]]
 
 ### Books & Courses
 - [[ Research & Helpful Resources ]]
