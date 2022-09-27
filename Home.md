@@ -5,7 +5,7 @@ ENSM will be using Python 3 complemented by React and FastAPI for the user inter
 The phases for the development of this project are as follows . . .
 | Phase | Description | Project Link |
 | ----- | ----------- | ------------ |
-| Research & Design |  |  |
+| Research & Design | Researching AI Deep Learning, Advanced Python, React, and FastAPI, the development of a SIEM, and the development of an AI model. Designing the project, in what steps the project will be done, how the user will interact with ENSM, and how the ENSM will operate. |  |
 | SIEM Development |  |  |
 | AI Development |  |  |
 | UI Development |  |  |
