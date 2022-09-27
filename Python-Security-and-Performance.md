@@ -1,3 +1,4 @@
 - Scan code with a vulnerability scanner.
 - Use [slots](https://www.youtube.com/watch?v=1UBr94hg0FE) when creating classes.
 - [Multi-Threading](https://www.youtube.com/watch?v=StmNWzHbQJU)
+- [Best practices](https://snyk.io/blog/python-security-best-practices-cheat-sheet/)
