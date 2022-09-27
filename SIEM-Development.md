@@ -1,3 +1,4 @@
+- [How SIEMs work](https://logsentinel.com/blog/siem-what-is-siem-how-it-works-and-useful-resources/?cookie-state-change=1664288511450)
 - [log monitoring strategy](https://security.stackexchange.com/questions/249365/can-siems-correlate-logs-from-different-sources)
 - [client server collection](https://medium.com/podiihq/networking-how-to-communicate-between-two-python-programs-abd58b97390a)
 - [multi-connection server and client](https://realpython.com/python-sockets/)
