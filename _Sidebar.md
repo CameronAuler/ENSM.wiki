@@ -5,7 +5,7 @@
 [[Research & Design Project 1]]
 
 ### Books & Courses
-- [[ Research and Helpful Resources ]]
+- [[ Research & Helpful Resources ]]
 
 ### Research
 - [[ SIEM Development ]]
