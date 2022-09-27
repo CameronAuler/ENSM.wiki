@@ -1,6 +1,9 @@
 [[ Home ]]
 
 ## Research & Design
+### Design Projects
+
+### Research
 
 ## Siem Development
 
