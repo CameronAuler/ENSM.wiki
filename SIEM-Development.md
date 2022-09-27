@@ -1,3 +1,5 @@
 - [log monitoring strategy](https://security.stackexchange.com/questions/249365/can-siems-correlate-logs-from-different-sources)
 - [client server collection](https://medium.com/podiihq/networking-how-to-communicate-between-two-python-programs-abd58b97390a)
 - [multi-connection server and client](https://realpython.com/python-sockets/)
+- [Log Gathering](https://www.exabeam.com/explainers/event-logging/events-and-logs/)
+- [Other logs to look at](https://www.manageengine.com/log-management/siem/collecting-and-analysing-different-log-types.html)
