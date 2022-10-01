@@ -11,7 +11,7 @@
 - [[ SIEM Development ]]
 - [[ Python Security and Performance ]]
 ## Siem Development
-
+- [[ Client to Server Connection ]]
 ## AI Development
 
 ## UI Development
