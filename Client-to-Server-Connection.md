@@ -12,3 +12,7 @@ while True:
     message_to_send = input("Enter your message : ")
     my_socket.send(message_to_send.encode())
 ```
+
+### Resources
+- [Python3 For Pentesting - Developing A TCP Server & Understanding Sockets](https://www.youtube.com/watch?v=2P8s_KV51rM)
+- [Python3 For Pentesting - Developing A TCP Client](https://www.youtube.com/watch?v=xbeNk-UQ0kE)
