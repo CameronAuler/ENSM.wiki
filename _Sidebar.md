@@ -15,6 +15,7 @@
 ## AI Development
 - [[ PyTorch ]]
 ## UI Development
+- [[ FastAPI ]]
 
 ## Software Integration
 - [[ SIEM, AI, and UI Integration ]]
