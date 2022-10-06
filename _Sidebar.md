@@ -10,10 +10,14 @@
 ### Research
 - [[ SIEM Development ]]
 - [[ Python Security and Performance ]]
+
 ## Siem Development
 - [[ Client to Server Connection ]]
+- [[ Data Analysis ]]
+
 ## AI Development
 - [[ PyTorch ]]
+
 ## UI Development
 - [[ FastAPI ]]
 
