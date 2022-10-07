@@ -7,7 +7,7 @@ Sockets are communication endpoints.
 | Socket Type | Description |
 | ----------- | ----------- |
 | socket.AF_INET | Internet socket |
-| socket.AF_BLUETOOTH | Blutooth socket |
+| socket.AF_BLUETOOTH | Bluetooth socket |
 
 ## Resources
 - [Socket Programming in Python (Guide)](https://realpython.com/python-sockets/)
