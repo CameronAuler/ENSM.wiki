@@ -1,8 +1,8 @@
 ## Client-server Architecture
-The server has a particular function and usually does not initiate the connection. The server stores the data or service that a client is trying to access, but it is the responsibility of the client to initiate the connection. Think of the server as a room. Each port is a door to that room
+The server has a particular function and usually does not initiate the connection. The server stores the data or service that a client is trying to access, but it is the responsibility of the client to initiate the connection. Think of the server as a room. Each port is a door to that room.
 
 ## Sockets
-Sockets are communication endpoints.
+Sockets are communication endpoints. Python requires a socket type and a protocol type in order to initialize an open port(*socket*).
 
 | Socket Type | Description |
 | ----------- | ----------- |
