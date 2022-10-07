@@ -9,6 +9,7 @@
 
 ### Research
 - [[ SIEM Development ]]
+- [[ Python Socket Programming ]]
 - [[ Python Security and Performance ]]
 
 ## Siem Development
