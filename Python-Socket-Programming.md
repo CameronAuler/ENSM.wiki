@@ -4,10 +4,15 @@ The server has a particular function and usually does not initiate the connectio
 ## Sockets
 Sockets are communication endpoints.
 
-| Socket Type | Description |
-| ----------- | ----------- |
-| socket.AF_INET | Internet socket |
+| Type | Description |
+| ---- | ----------- |
+| SOCKETS |  |
+| socket.AF_INET | Internet socket for IPv4 |
+| socket.AF_INET6 | Internet socket for IPv6 |
 | socket.AF_BLUETOOTH | Bluetooth socket |
+| PROTOCOLS |  |
+
+
 
 ## Resources
 - [Socket Programming in Python (Guide)](https://realpython.com/python-sockets/)
