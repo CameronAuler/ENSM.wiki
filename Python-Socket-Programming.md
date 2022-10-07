@@ -12,8 +12,8 @@ Sockets are communication endpoints.
 
 | Protocol Type | Description |
 | ------------- | ----------- |
-| SOCK_STREAM | TCP |
-| SOCK_DGRAM | UPD |
+| SOCK_STREAM | TCP - connection-based socket. |
+| SOCK_DGRAM | UPD - unverified datagram socket. |
 
 
 
