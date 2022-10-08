@@ -11,6 +11,7 @@
 - [[ SIEM Development ]]
 - [[ Python Socket Programming ]]
 - [[ Python Security and Performance ]]
+- [[ Python Logging ]]
 
 ## Siem Development
 - [[ Client to Server Connection ]]
