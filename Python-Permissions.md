@@ -1,0 +1,1 @@
+- [Run Command Prompt and Powershell as Admin (Python)](https://www.xingyulei.com/post/py-admin/index.html)
