@@ -12,6 +12,7 @@
 - [[ Python Socket Programming ]]
 - [[ Python Security and Performance ]]
 - [[ Python Logging ]]
+- [[ Python SFTP ]]
 
 ## Siem Development
 - [[ Client to Server Connection ]]
