@@ -1,1 +1,3 @@
-[Python API Development](https://www.youtube.com/watch?v=0sOvCWFmrtA)
+- [Python API Development](https://www.youtube.com/watch?v=0sOvCWFmrtA)
+- [FastAPI and React Full-stack Application: Introduction to Project](https://www.youtube.com/watch?v=kBbKf9wliuc&list=PLU7aW4OZeUzwYXbC_mbQJdAU7JUu81RZo)
+- 
