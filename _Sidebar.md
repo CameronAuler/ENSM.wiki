@@ -13,6 +13,7 @@
 - [[ Python Security and Performance ]]
 - [[ Python Logging ]]
 - [[ Python File Transfer and Logging ]]
+- [[ Python Permissions ]]
 
 ## Siem Development
 - [[ Client to Server Connection ]]
