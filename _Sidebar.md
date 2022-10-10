@@ -12,7 +12,7 @@
 - [[ Python Socket Programming ]]
 - [[ Python Security and Performance ]]
 - [[ Python Logging ]]
-- [[ Python File Transfer and Logging ]]
+- [[ Python File or Data Transfer ]]
 - [[ Python Permissions ]]
 
 ## Siem Development
