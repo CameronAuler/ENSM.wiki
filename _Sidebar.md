@@ -1,8 +1,6 @@
 [[ Home ]]
 
-## Research & Design
-- [[ ENSM Structure ]]
-
+## Research
 ### Design Projects
 - [[ Research and Design Project 1 ]]
 
@@ -16,6 +14,9 @@
 - [[ Python Logging ]]
 - [[ Python File or Data Transfer ]]
 - [[ Python Permissions ]]
+
+## Design
+- [[ ENSM Structure ]]
 
 ## Siem Development
 - [[ Client to Server Connection ]]
