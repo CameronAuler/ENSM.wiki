@@ -1,0 +1,1 @@
+SIEM requires the capacity to manage high amounts of data sent from all over the network. Since network programming and log collection were not within the scope of our projects focus, we decided to use an established open-source pipeline called [[ Logstash ]].
