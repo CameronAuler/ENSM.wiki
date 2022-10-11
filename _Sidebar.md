@@ -11,6 +11,8 @@
 - [[ Python Logging ]]
 - [[ Python File or Data Transfer ]]
 - [[ Python Permissions ]]
+- [[ Client to Server Connection ]]
+- [[ Data Analysis ]]
 
 # [[ Design ]]
 - [[ ENSM Structure ]]
@@ -26,13 +28,12 @@
    - [[ Functionbeat ]]
 - [[ Logstash ]]
 
-- [[ Client to Server Connection ]]
-- [[ Data Analysis ]]
+## [[Analysis Engine Development ]]
+- [[ Neural Networks ]]
 
-## AI Development
 - [[ PyTorch ]]
 
-## UI Development
+## UI
 - [[ FastAPI ]]
 
 ## Software Integration
