@@ -12,7 +12,7 @@
 - [[ Python File or Data Transfer ]]
 - [[ Python Permissions ]]
 
-## [[ Design ]]
+# [[ Design ]]
 - [[ ENSM Structure ]]
 
 ## Environment Setup
