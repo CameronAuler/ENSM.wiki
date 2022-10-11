@@ -11,6 +11,7 @@
 
 ## Logging
 - [Python Tutorial: Logging Advanced - Loggers, Handlers, and Formatters](https://www.youtube.com/watch?v=jxmzY9soFXg)
+- [Syslog Explained | Cisco CCNA 200-301](https://www.youtube.com/watch?v=BMVHHX02T4Q)
 
 ## Running Commands
 - [How to Auto Run any Program as Admin on Startup in Windows 10 (Without Prompt!)](https://www.youtube.com/watch?v=_bTTdKi7Lvg)
