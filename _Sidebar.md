@@ -39,6 +39,6 @@
 
 # [[ UI ]]
 
-# [[ Docmunentation ]]
+# [[ Documentation ]]
 - [[ Full Stack Configuration ]]
 - [[ ENSM Only Configuration ]]
