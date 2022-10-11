@@ -5,6 +5,7 @@
 - [[ Research and Design Project 1 ]]
 
 ### Research
+- [[ Text Book Sources ]]
 - [[ SIEM Development ]]
 - [[ Python Socket Programming ]]
 - [[ Python Security and Performance ]]
