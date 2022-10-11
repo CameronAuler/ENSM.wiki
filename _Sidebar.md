@@ -15,7 +15,16 @@
 ## Design
 - [[ ENSM Structure ]]
 
-## Siem Development
+## Environment Setup
+- [[ Filebeat ]]
+- [[ Metricbeat ]]
+- [[ Packetbeat ]]
+- [[ Winlogbeat ]]
+- [[ Auditbeat ]]
+- [[ Heartbeat ]]
+- [[ Functionbeat ]]
+- [[ Logstash ]]
+
 - [[ Client to Server Connection ]]
 - [[ Data Analysis ]]
 
