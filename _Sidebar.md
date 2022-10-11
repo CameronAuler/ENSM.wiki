@@ -16,7 +16,7 @@
 - [[ ENSM Structure ]]
 
 # [[ Environment Setup ]]
-### Beats
+- [[ Beats ]]
    - [[ Filebeat ]]
    - [[ Metricbeat ]]
    - [[ Packetbeat ]]
