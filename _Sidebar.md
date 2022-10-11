@@ -15,7 +15,7 @@
 # [[ Design ]]
 - [[ ENSM Structure ]]
 
-# [[ Environment Setup ]]
+# [[ Pipeline Setup ]]
 - [[ Beats ]]
    - [[ Filebeat ]]
    - [[ Metricbeat ]]
