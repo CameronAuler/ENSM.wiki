@@ -1,6 +1,6 @@
 [[ Home ]]
 
-## [[ Research ]]
+# [[ Research ]]
 ### Design Projects
 - [[ Research and Design Project 1 ]]
 
