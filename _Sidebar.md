@@ -1,6 +1,8 @@
 [[ Home ]]
 
 ## Research & Design
+- [[ ENSM Structure ]]
+
 ### Design Projects
 - [[ Research and Design Project 1 ]]
 
