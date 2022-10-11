@@ -28,15 +28,12 @@
    - [[ Functionbeat ]]
 - [[ Logstash ]]
 
-## [[Analysis Engine Development ]]
+# [[Analysis Engine Development ]]
 - [[ Neural Networks ]]
-
 - [[ PyTorch ]]
 
-## UI
-- [[ FastAPI ]]
+# [[ Training and Testing ]]
+- [[ Analysis Engine Training ]]
+- [[ Analysis Engine Testing ]]
 
-## Software Integration
-- [[ SIEM, AI, and UI Integration ]]
-
-## Testing
+# [[ UI ]]
