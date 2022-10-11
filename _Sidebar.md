@@ -15,14 +15,15 @@
 # [[ Design ]]
 - [[ ENSM Structure ]]
 
-## Environment Setup
-- [[ Filebeat ]]
-- [[ Metricbeat ]]
-- [[ Packetbeat ]]
-- [[ Winlogbeat ]]
-- [[ Auditbeat ]]
-- [[ Heartbeat ]]
-- [[ Functionbeat ]]
+# [[ Environment Setup ]]
+### Beats
+   - [[ Filebeat ]]
+   - [[ Metricbeat ]]
+   - [[ Packetbeat ]]
+   - [[ Winlogbeat ]]
+   - [[ Auditbeat ]]
+   - [[ Heartbeat ]]
+   - [[ Functionbeat ]]
 - [[ Logstash ]]
 
 - [[ Client to Server Connection ]]
