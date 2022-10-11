@@ -1,0 +1,1 @@
+BEATS --> Logstash --> ENSM --> UI
