@@ -9,7 +9,7 @@ Much like Elasticsearch, ENSM gets passed logs from all hosts on a network by Lo
 ### Project Phases
 | Phase | Description |
 | ----- | ----------- |
-| Research |  |
+| [[ Research ]] | Research machine learning, deep learning, python AI development, etc. Everything you need to complete the project. |
 | Design |  |
 | Logging Configuration |  |
 | AI Development | Developing an AI model that analyzes the incoming data and assesses it to determine potential security threats. |
