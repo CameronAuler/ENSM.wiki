@@ -24,6 +24,9 @@ SUPPORTING CONCEPTS:
 
 This section is all about supplemental code that we used to research and investigate the functionalities that we will be using to create our AI. This is all meant to deepen our understanding of the processes that go on behind the scenes in case we need to manipulate logs/data down the line in order to debug/enhance our AI's cognitive abilities. 
 
+[PARSING (Continued)](https://github.com/CameronAuler/ENSM/tree/main/Code/Networking/system)
+
+* These files dig a little more into collecting individual aspects fro logs. Goal was to dig into grabbing specific parts of logs/ specific logs. 
 
 
 
