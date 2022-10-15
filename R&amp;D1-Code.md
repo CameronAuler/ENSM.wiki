@@ -2,12 +2,23 @@ R&D PROJECT 1 CODE:
 
 In this phase of our project, we aimed to create the networking and communications scripts and layout how our machines will communicate at the very base level. 
 
+MAIN CONCEPTS:
+
 To start this process, client and server connection scripts were created:
 
 [CLIENT-SERVER SCRIPTS](https://github.com/CameronAuler/ENSM/tree/main/Code/Networking/sender-receiver)
 
-* Sender: This script is for an end node that logs will be collected from. The goal of this script is to establish a connection with a server endpoint that will be acting as a collection hub for our log ingestion. This script uses Python's socket module, OS module, and Time module to build a ground up custom connection that we can use to streamline the log collection process and only send exactly what we need at the most efficient speed possible. 
-* Receiver: This script is built for the log ingestion endpoint. This script uses Python's socket module, OS module, and Time module to handle incoming connections and what to do with data in a custom format to meet our needs in the most efficient way possible. 
+* Sender.py: This script is for an end node that logs will be collected from. The goal of this script is to establish a connection with a server endpoint that will be acting as a collection hub for our log ingestion. This script uses Python's socket module, OS module, and Time module to build a ground up custom connection that we can use to streamline the log collection process and only send exactly what we need at the most efficient speed possible. 
+* Receiver.py: This script is built for the log ingestion endpoint. This script uses Python's socket module, OS module, and Time module to handle incoming connections and what to do with data in a custom format to meet our needs in the most efficient way possible. 
+
+After the initial connection scripts were created, we moved on to brainstorm how the next phase, actual data/log ingestion would work out. To start this process, we examined common log structures and created parsing scripts to handle the collection:
+
+[LOG-PARSING SCRIPTS](https://github.com/CameronAuler/ENSM/tree/main/Code/Analysis)
+
+* Analysis.py: This script is a general starting point that we used to begin log manipulation. This script focuses on examining a log file and manipulating it in a way that we could use to effectively store and manipulate log data for further use.
+* Windowslogparse.py: This script takes a windows log and formats it into an exportable format that we can use for later manipulation. This script was built off of Analysis.py and is a proof of concept for our log manipulation efforts. We will use this as a point of reference for collecting and manipulating future collected logs. This script uses class objects and base python concepts to parse data into a readable and ingestible format for future analyzing. 
+
+
 
 
 
