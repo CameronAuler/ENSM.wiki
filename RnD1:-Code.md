@@ -20,6 +20,10 @@ After the initial connection scripts were created, we moved on to brainstorm how
 * Windowslogparse.py: This script takes a windows log and formats it into an exportable format that we can use for later manipulation. This script was built off of Analysis.py and is a proof of concept for our log manipulation efforts. We will use this as a point of reference for collecting and manipulating future collected logs. This script uses class objects and base python concepts to parse data into a readable and ingestible format for future analyzing. 
 
 
+SUPPORTING CONCEPTS:
+
+This section is all about supplemental code that we used to research and investigate the functionalities that we will be using to create our AI. This is all meant to deepen our understanding of the processes that go on behind the scenes in case we need to manipulate logs/data down the line in order to debug/enhance our AI's cognitive abilities. 
+
 
 
 
