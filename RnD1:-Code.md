@@ -28,5 +28,9 @@ This section is all about supplemental code that we used to research and investi
 
 * These files dig a little more into collecting individual aspects fro logs. Goal was to dig into grabbing specific parts of logs/ specific logs. 
 
+[CLIENT SERVER CHAT](https://github.com/CameronAuler/ENSM/tree/main/Code/Networking/chat)
+
+* These programs made a socket chat to deepen our understanding of client server socket connections and data transfer in general
+
 
 
