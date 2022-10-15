@@ -5,3 +5,5 @@ Initially, ENSM was going to be an entire log collection and analysis system int
 
 ## Shift In Scope
 While researching the elastic stack four separate attempts were made to meet the proper configuration standards for an ENSM testing environment. The first prototype failed because of system 
+
+![](https://github.com/CameronAuler/ENSM/blob/712cdc8f48c12f4a374fd60d06e4076d46262b24/Images/elastic-stack-prototyping.png)
