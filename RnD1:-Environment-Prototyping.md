@@ -8,4 +8,4 @@ While researching the elastic stack, four separate attempts were made to meet th
 
 ![](https://github.com/CameronAuler/ENSM/blob/712cdc8f48c12f4a374fd60d06e4076d46262b24/Images/elastic-stack-prototyping.png)
 
-All of the configurations were performed using the elastic stack [DOCUMENTATION](https://www.elastic.co/guide/en/elastic-stack/current/installing-elastic-stack.html)
+All of the configurations were performed using the elastic stack [DOCUMENTATION](https://www.elastic.co/guide/en/elastic-stack/current/installing-elastic-stack.html).
