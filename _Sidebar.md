@@ -5,6 +5,7 @@
 - [[ Research and Design Project 1 ]]
    - [[ RnD1: Code ]]
    - [[ RnD1: Environment Prototyping ]]
+   - [[ RnD1: Environment Setup ]]
 
 ### Research
 - [[ Text Book Sources ]]
