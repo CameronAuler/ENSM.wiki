@@ -3,7 +3,8 @@
 # [[ Research ]]
 ### Design Projects
 - [[ Research and Design Project 1 ]]
-- [[ R&D1-Code ]]
+   - [[ R&D1: Code ]]
+   - [[ R&D1: Environment Prototyping ]]
 
 ### Research
 - [[ Text Book Sources ]]
