@@ -1,1 +1,15 @@
 Analysis Engine Dev
+
+## Resources
+
+### Analysis Engine
+- [Build Your Own Elasticsearch](https://www.youtube.com/watch?v=eEXoee0QriU)
+- [CS50's Introduction to Artificial Intelligence with Python](https://www.youtube.com/playlist?list=PLBw9d_OueVJS_084gYQexJ38LC2LEhpR4)
+- [Python Machine Learning & AI Mega Course - Learn 4 Different Areas of ML & AI](https://www.youtube.com/watch?v=WFr2WgN9_xE)
+- [Python data classes will save you HOURS, also featuring attrs](https://www.youtube.com/watch?v=vBH6GRJ1REM&t=129s)
+
+Logging
+- [Installing and Configuring Elasticsearch and Kibana 8.x](https://www.youtube.com/watch?v=kkrLanotz1I&t=395s)
+- [Installing and Configuring Logstash to Ingest Fortinet Syslogs](https://www.youtube.com/watch?v=Tp5dI-GDerM)
+- [Enable Kibana Monitoring](https://www.youtube.com/watch?v=JoXZQnkRJz8)
+- [Adding Nodes to an Elasticsearch Cluster](https://www.youtube.com/watch?v=XyQ4AN1Jn78)
