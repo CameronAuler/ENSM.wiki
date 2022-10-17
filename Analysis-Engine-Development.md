@@ -13,3 +13,4 @@ Logging
 - [Installing and Configuring Logstash to Ingest Fortinet Syslogs](https://www.youtube.com/watch?v=Tp5dI-GDerM)
 - [Enable Kibana Monitoring](https://www.youtube.com/watch?v=JoXZQnkRJz8)
 - [Adding Nodes to an Elasticsearch Cluster](https://www.youtube.com/watch?v=XyQ4AN1Jn78)
+- [Easy Step by Step guide on how to Install Elastic, Kibana, and Log stash Stack 8.3 on Windows 10](https://www.youtube.com/watch?v=BybAetckH88)
