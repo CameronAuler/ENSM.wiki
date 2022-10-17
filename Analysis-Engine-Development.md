@@ -21,5 +21,18 @@ Analysis Engine Dev
 - [Using Elastic and Python for Logging - Apr 29, 2020 Elastic Meetup](https://www.youtube.com/watch?v=_hhO56anumg)
 - [How to Use Logstash to import CSV Files Into ElasticSearch](https://www.youtube.com/watch?v=_kqunm8w7GI)
 
+### Logstash Output Pointing
+- [Output Plugins](https://www.elastic.co/guide/en/logstash/current/output-plugins.html)
+   - [File Output Plugin](https://www.elastic.co/guide/en/logstash/current/plugins-outputs-file.html)
+   - [Elasticsearch Output Plugin](https://www.elastic.co/guide/en/logstash/current/plugins-outputs-elasticsearch.html)
+   - [CSV Output Plugin](https://www.elastic.co/guide/en/logstash/current/plugins-outputs-csv.html)
+   - [Syslog Output Plugin](https://www.elastic.co/guide/en/logstash/current/plugins-outputs-syslog.html)
+   - [TCP Output Plugin](https://www.elastic.co/guide/en/logstash/current/plugins-outputs-tcp.html)
+- [How to use Logstash to parse and import JSON data into Elasticsearch](https://www.youtube.com/watch?v=_qgS1m6NTIE)
+- [Introduction to logging to ELK using python](https://www.youtube.com/watch?v=_EnyrFKF4K4)
+
+### Output Formatting
+- [Elastic Common Schema(ECS)](https://www.elastic.co/blog/introducing-the-elastic-common-schema)
+
 ### Certifications
 - [Elastic certs](https://www.elastic.co/training/certification)
