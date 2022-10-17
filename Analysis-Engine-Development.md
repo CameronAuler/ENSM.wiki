@@ -14,3 +14,5 @@ Logging
 - [Enable Kibana Monitoring](https://www.youtube.com/watch?v=JoXZQnkRJz8)
 - [Adding Nodes to an Elasticsearch Cluster](https://www.youtube.com/watch?v=XyQ4AN1Jn78)
 - [Easy Step by Step guide on how to Install Elastic, Kibana, and Log stash Stack 8.3 on Windows 10](https://www.youtube.com/watch?v=BybAetckH88)
+- [ELK Stack Setup with Alerts and Rules Feature Enabled Complete Walkthrough](https://www.youtube.com/watch?v=M6i_GEpdvOU)
+- [Searching Engine Using Artificial Intelligence In Python | Searching Engine In Python For Beginners](https://www.youtube.com/watch?v=y6ZeJhueyqw)
