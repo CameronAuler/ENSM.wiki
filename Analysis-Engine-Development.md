@@ -30,6 +30,7 @@ Analysis Engine Dev
    - [TCP Output Plugin](https://www.elastic.co/guide/en/logstash/current/plugins-outputs-tcp.html)
 - [How to use Logstash to parse and import JSON data into Elasticsearch](https://www.youtube.com/watch?v=_qgS1m6NTIE)
 - [Introduction to logging to ELK using python](https://www.youtube.com/watch?v=_EnyrFKF4K4)
+- [Real TIme Python Log Ingestion with Logstash & elk and Visualize Logs on Kibana | Demo & Code](https://www.youtube.com/watch?v=wisXOgaTEU8)
 
 ### Output Formatting
 - [Elastic Common Schema(ECS)](https://www.elastic.co/blog/introducing-the-elastic-common-schema)
