@@ -18,6 +18,7 @@
 - [[ Python Permissions ]]
 - [[ Client to Server Connection ]]
 - [[ Data Analysis ]]
+- [[ Ethical Concerns ]]
 
 # [[ Design ]]
 - [[ ENSM Structure ]]
