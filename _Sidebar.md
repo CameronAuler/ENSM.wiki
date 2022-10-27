@@ -8,6 +8,7 @@
    - [[ RnD1: Environment Setup ]]
    - [[ RnD1: Logstash Export ]]
 - [[ Research and Design Project 2 ]]
+   - [[ RnD2: Environment Setup ]]
 
 ### Research
 - [[ Text Book Sources ]]
