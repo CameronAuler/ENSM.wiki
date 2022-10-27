@@ -2,6 +2,7 @@
 | Project | Description |
 | ------- | ----------- |
 | [[ Research and Design Project 1 ]] |  |
+| [[ Research and Design Project 2 ]] |  |
 
 
 
