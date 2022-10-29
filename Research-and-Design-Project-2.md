@@ -17,3 +17,4 @@ WEEK 2:
 WEEK 3:
 
 - Create standard for logs (as standardized as they can be) and hypothesize AI Ingestion techniques. 
+- Begin Planning AI model 
