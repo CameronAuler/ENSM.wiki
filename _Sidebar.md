@@ -22,6 +22,7 @@
 - [[ Client to Server Connection ]]
 - [[ Data Analysis ]]
 - [[ Ethical Concerns ]]
+- [[ Legal Concerns ]]
 
 # [[ Design ]]
 - [[ ENSM Structure ]]
