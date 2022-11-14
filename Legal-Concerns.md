@@ -14,15 +14,3 @@ https://content.next.westlaw.com/practical-law/document/Ibc68c39002d611e9a5b3e3d
 https://www.sciencedirect.com/science/article/pii/S2666659620300056 
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8963864/#:~:text=The%20legal%20and%20ethical%20issues,the%20role%20of%20human%20judgment. 
-
-
-	Current attempts to mitigate this issue of accountability are a very hot topic. The issue is so complex and debated that regulatory entities such as Consumer Product Safety Commission, FTC, and FFC might not be responsible for monitoring and regulating this technology. It seems that the only mitigations for these dangers are well understood and implemented cases of this technology where the outcomes are almost completely controlled and predicted. The gray area with this mitigation technique is that the complexity of AI operations varies tremendously, and the use cases are almost infinite. 
-
-Sources:
-	
-	These sources examine implications of the “free thought” of artificial intelligence in regards to legal accountability, among other things such as ethical concerns. The goal of using these sources was to examine law in regards to AI use and the varying accountability issues that come with it in different fields. The information in these sources comes from two separate fields, law as a whole and the healthcare industry; these sources provide insight from two huge disciplines related to use of this technology. 
-https://content.next.westlaw.com/practical-law/document/Ibc68c39002d611e9a5b3e3d9e23d7429/Practice-Note-Artificial-Intelligence-Key-Legal-Issues-Overview-AI-as-Intellectual-Property?viewType=FullText&originationContext=document&transitionType=DocumentItem&ppcid=ac95d5e597084461b1e655a704f6b8cd&contextData=(sc.RelatedInfo)&firstPage=true 
-
-https://www.sciencedirect.com/science/article/pii/S2666659620300056 
-
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8963864/#:~:text=The%20legal%20and%20ethical%20issues,the%20role%20of%20human%20judgment. 
