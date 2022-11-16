@@ -27,6 +27,10 @@
 # [[ Design ]]
 - [[ ENSM Structure ]]
 
+# [[ Testing Environment ]]
+- [[ Networking ]]
+- [[ pfSense Firewall ]]
+
 # [[ Pipeline Setup ]]
 - [[ Beats ]]
    - [[ Filebeat ]]
