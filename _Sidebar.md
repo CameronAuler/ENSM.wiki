@@ -30,6 +30,7 @@
 # [[ Testing Environment ]]
 - [[ Networking ]]
 - [[ pfSense Firewall ]]
+- [[ Wireguard ]]
 
 # [[ Pipeline Setup ]]
 - [[ Beats ]]
