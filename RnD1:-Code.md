@@ -2,7 +2,7 @@ R&D PROJECT 1 CODE:
 
 In this phase of our project, we aimed to create the networking and communications scripts and layout how our machines will communicate at the very base level. 
 
-MAIN CONCEPTS:
+## Main Concepts
 
 To start this process, client and server connection scripts were created:
 
