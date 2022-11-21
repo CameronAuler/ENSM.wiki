@@ -1,6 +1,4 @@
-R&D PROJECT 1 CODE:
-
-In this phase of our project, we aimed to create the networking and communications scripts and layout how our machines will communicate at the very base level. 
+For the first ENSM research and design project, the main goal of the ENSM team was to test out the validity and scope of our idea and refine a more detailed and accurate plan. We created the following scripts in order to test how we would develop the major aspects of a SIEM. 
 
 ## Main Concepts
 
