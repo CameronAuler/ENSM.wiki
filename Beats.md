@@ -14,3 +14,6 @@ Winlogbeat
 
 Auditbeat
 - [Auditbeat: Lightweight shipper for audit data](https://www.elastic.co/beats/auditbeat)
+
+Heartbeat
+- [Heartbeat: Lightweight shipper for uptime monitoring](https://www.elastic.co/beats/heartbeat)
