@@ -17,6 +17,6 @@ Much like Elasticsearch, ENSM gets passed logs/network data from hosts on a netw
 | [[ Development ]] | The process of developing the ENSM software, how we did it, what tools we used, problems/bugs that we ran into along the way, and the code. |
 | [[ Training and Testing ]] | Our findings from the training and testing of the ENSM software. This will include the analysis of functionality, efficiency, accuracy, etc. |
 | [[ UI ]] |  |
-| [[ Documentation ]] | All of the dependencies, commands, installation steps, and configuration steps needed to be able to use ENSM as a user. |
+| [[ Documentation ]] | All of the dependencies, commands, installation steps, and configuration steps needed to be able to use ENSM. Whether you are a new user or a returning one, this is the place you need to go if you have technical questions. |
 
 
