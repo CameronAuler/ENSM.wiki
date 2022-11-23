@@ -1,6 +1,4 @@
 # [[ Home ]]
-
-# [[ All About ENSM ]]
 - [[ Abstract, Problem, and Purpose ]]
 
 # [[ Research ]]
