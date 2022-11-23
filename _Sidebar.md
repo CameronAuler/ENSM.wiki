@@ -35,13 +35,6 @@
 
 # [[ Pipeline Configuration ]]
 - [[ Beats ]]
-   - [[ Filebeat ]]
-   - [[ Metricbeat ]]
-   - [[ Packetbeat ]]
-   - [[ Winlogbeat ]]
-   - [[ Auditbeat ]]
-   - [[ Heartbeat ]]
-   - [[ Functionbeat ]]
 - [[ Logstash ]]
 
 # [[ Development ]]
