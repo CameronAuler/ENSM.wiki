@@ -11,11 +11,6 @@ Much like Elasticsearch, ENSM gets passed logs/network data from hosts on a netw
 ### Project Phases
 | Phase | Description |
 | ----- | ----------- |
-| [[ Research ]] | Machine learning, deep learning, python AI development, etc. all of the sources we learned from to complete the project. |
-| Design |  |
-| Logging Configuration |  |
-| AI Development | Developing an AI model that analyzes the incoming data and assesses it to determine potential security threats. |
-| UI Development | Developing a clean and user-friendly UI that allows users to parse through log/network data, understand the AI assessments, and react in a timely manner to any potential security threats. |
-| Integration | Combining all of these project aspects into one piece of software. |
-| Testing | Testing the software to make sure it satisfies security and functionality standards as well as our own. |
+| [[ Research and Design ]] | All of the research that was done in preparation for the development of ENSM and the planning/design that will give us a  blueprint of what ENSM should be. This includes research about AI and deep learning, research about the Python programming language and its AI modules/capabilities, the design of the software and how each aspect will function with one another, and the design of how the ENSM software will interact with other dependencies such as Logstash, beats and the overall network. |
+
 
