@@ -1,5 +1,4 @@
-AI Model Design
-
+## Resources
 - [Building a neural network FROM SCRATCH (no Tensorflow/Pytorch, just numpy & math)](https://www.youtube.com/watch?v=w8yWXqWQYmU)
 - [How to Build Artificial Neural Network ANN for Prediction Maps with GIS data? | Course Trailer](https://www.youtube.com/watch?v=xrBkTy_F-h8)
 - [Build a Neural Net in 4 Minutes](https://www.youtube.com/watch?v=h3l4qz76JhQ)
