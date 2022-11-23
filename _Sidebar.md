@@ -1,8 +1,8 @@
 # [[ Home ]]
 - [[ Abstract, Problem, and Purpose ]]
 
-# [[ Research ]]
-### Design Projects
+# [[ Research and Design ]]
+### Capstone Design Projects
 - [[ Research and Design Project 1 ]]
    - [[ RnD1: Code ]]
    - [[ RnD1: Environment Prototyping ]]
@@ -25,7 +25,7 @@
 - [[ Ethical Concerns ]]
 - [[ Legal Concerns ]]
 
-# [[ Design ]]
+### Design
 - [[ ENSM Structure ]]
 
 # [[ Testing Environment ]]
