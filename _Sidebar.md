@@ -10,7 +10,7 @@
    - [[ RnD1: Logstash Export ]]
 - [[ Research and Design Project 2 ]]
    - [[ RnD2: Environment Setup ]]
-   - [[ RnD2: Log Parsing ]]
+   - [[ RnD2: AI Model Design ]]
 
 ### Research
 - [[ Text Book Sources ]]
