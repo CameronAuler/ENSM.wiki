@@ -5,3 +5,6 @@ Filebeat
 
 Metricbeat
 - [Metricbeat: Lightweight shipper for metrics](https://www.elastic.co/beats/metricbeat)
+
+Packetbeat
+- [Packetbeat: Lightweight shipper for network data](https://www.elastic.co/beats/packetbeat)
