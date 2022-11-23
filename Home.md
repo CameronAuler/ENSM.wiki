@@ -11,6 +11,7 @@ Much like Elasticsearch, ENSM gets passed logs/network data from hosts on a netw
 ### Project Phases
 | Phase | Description |
 | ----- | ----------- |
-| [[ Research and Design ]] | All of the research that was done in preparation for the development of ENSM and the planning/design that will give us a  blueprint of what ENSM should be. This includes research about AI and deep learning, research about the Python programming language and its AI modules/capabilities, the design of the software and how each aspect will function with one another, and the design of how the ENSM software will interact with other dependencies such as Logstash, beats and the overall network. |
+| [[ Research and Design ]] | All of the research that was done in preparation for the development of ENSM and the planning/design that will give us a  blueprint of what ENSM should be. This includes research about AI and deep learning, research about the Python programming language and its AI modules/capabilities, the design of the software and how each aspect will function with one another, and the design of how the ENSM software will interact with dependencies such as Logstash, beats and the overall network. |
+| [[ Testing Environment ]] | All of the configuration documentation for the testing environment that was used to test ENSM including networking, system configuration for each individual system, and the purpose of each system in relation to ENSM. |
 
 
