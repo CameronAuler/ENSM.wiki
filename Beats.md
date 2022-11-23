@@ -8,3 +8,6 @@ Metricbeat
 
 Packetbeat
 - [Packetbeat: Lightweight shipper for network data](https://www.elastic.co/beats/packetbeat)
+
+Winlogbeat
+- [Winlogbeat: Lightweight shipper for Windows event logs](https://www.elastic.co/beats/winlogbeat)
