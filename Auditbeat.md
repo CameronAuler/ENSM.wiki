@@ -1,1 +1,0 @@
-[Auditbeat: Lightweight shipper for audit data](https://www.elastic.co/beats/auditbeat)
