@@ -1,4 +1,7 @@
-[[ Home ]]
+# [[ Home ]]
+
+# [[ All About ENSM ]]
+- [[ Abstract, Problem, and Purpose ]]
 
 # [[ Research ]]
 ### Design Projects
