@@ -17,3 +17,6 @@ Auditbeat
 
 Heartbeat
 - [Heartbeat: Lightweight shipper for uptime monitoring](https://www.elastic.co/beats/heartbeat)
+
+Functionbeat
+- [Functionbeat: Serverless shipper for cloud data](https://www.elastic.co/beats/functionbeat)
