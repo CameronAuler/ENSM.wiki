@@ -3,6 +3,10 @@ The ENSM project is a network security analytics engine integrated with artifici
 ## How Does ENSM work?
 Much like Elasticsearch, ENSM gets passed logs/network data from hosts on a network through Logstash which is a log-gathering engine that uses beats(*local log parsing utilities*) installed on all of the different systems on the network to access their logs. The data that ENSM receives is then processed through the ENSM AI-enhanced analysis engine which finds patterns in the logs and determines if there is a potential security threat event happening. The data is then passed to a UI interpreter which displays the data to the user interface.
 
+For more information on the ENSM project visit our other informational pages . . .
+
+- [[ Abstract, Problem, and Purpose ]]
+
 ### Project Phases
 | Phase | Description |
 | ----- | ----------- |
