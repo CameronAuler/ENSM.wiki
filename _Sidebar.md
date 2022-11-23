@@ -44,7 +44,7 @@
    - [[ Functionbeat ]]
 - [[ Logstash ]]
 
-# [[Analysis Engine Development ]]
+# [[ Development ]]
 - [[ Neural Networks ]]
 - [[ PyTorch ]]
 
