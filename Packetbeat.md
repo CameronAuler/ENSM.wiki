@@ -1,1 +1,0 @@
-[Packetbeat: Lightweight shipper for network data](https://www.elastic.co/beats/packetbeat)
