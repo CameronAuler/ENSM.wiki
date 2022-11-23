@@ -1,1 +1,0 @@
-[Winlogbeat: Lightweight shipper for Windows event logs](https://www.elastic.co/beats/winlogbeat)
