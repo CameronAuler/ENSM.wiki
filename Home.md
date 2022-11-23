@@ -1,4 +1,3 @@
-## About
 The ENSM project is a network security analytics engine integrated with artificial intelligence that provides enhanced network monitoring and threat detection capabilities. As an important and adaptive component in network security data analysis pipelines, ENSM uses custom logging and security configurations allowing network admins or the SOC to customize their network analytics to their liking. With an AI-enhanced analysis engine built for recognizing potential security threat events, ENSM delivers insightful findings, and organized network data. ENSM will use Python 3 accompanied by the AI utilities PyTorch, Tensorflow, and Keras. Depending on our timeframe for the completion of this project, a UI may be developed to replace the UI stack component.
 
 ## How Does ENSM work?
