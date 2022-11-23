@@ -33,7 +33,7 @@
 - [[ pfSense Firewall ]]
 - [[ Wireguard ]]
 
-# [[ Pipeline Setup ]]
+# [[ Pipeline Configuration ]]
 - [[ Beats ]]
    - [[ Filebeat ]]
    - [[ Metricbeat ]]
