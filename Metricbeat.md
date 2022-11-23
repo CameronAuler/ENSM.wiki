@@ -1,1 +1,0 @@
-[Metricbeat: Lightweight shipper for metrics](https://www.elastic.co/beats/metricbeat)
