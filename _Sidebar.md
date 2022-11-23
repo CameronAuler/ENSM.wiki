@@ -42,8 +42,8 @@
 - [[ PyTorch ]]
 
 # [[ Training and Testing ]]
-- [[ Analysis Engine Training ]]
-- [[ Analysis Engine Testing ]]
+- [[ Training ]]
+- [[ Testing ]]
 
 # [[ UI ]]
 
