@@ -6,3 +6,5 @@ Whether a network is for an international enterprise or a local business, networ
 
 ## Purpose
 The purpose of the ENSM project is to make processing log data and network traffic as efficient as possible which will ease the burden on the SOC team by providing an in-depth analysis of what is going on over a network. This in-depth analysis will be executed by the ENSM AI analysis engine which identifies patterns and flags within log data and network traffic leading to a more efficient response to any cyber threats.
+
+The ENSM project will also allow the ENSM team to do in-depth research and development in the field of artificial intelligence and SIEM infrastructure which is common in corporate/business security.
