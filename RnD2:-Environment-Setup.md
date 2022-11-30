@@ -1,5 +1,4 @@
-In this section we will cover lab environment set up.
-
+The ENSM testing environment requires 
 We will need to create our virtual machines to use in log gathering
 
 <html>
