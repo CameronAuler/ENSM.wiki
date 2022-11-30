@@ -14,4 +14,5 @@ The ENSM testing environment will utilize a basic WAN-to-LAN network structure w
 | Windows Server | SMTP |
 | Windows WKS | Workstation |
 
-
+ ## Testing Environment Network Map
+![](https://github.com/CameronAuler/ENSM/blob/43bef9826cf9b2f570eb3d61f3ed65d277186695/Files/Testing%20Environment/Lab%20Environment%20Network%20Map.png)
