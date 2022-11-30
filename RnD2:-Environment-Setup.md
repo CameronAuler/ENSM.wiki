@@ -6,7 +6,7 @@ The ENSM testing environment will utilize a basic WAN-to-LAN network structure w
 | OS | Service |
 | -- | ------- |
 | Ubuntu | SIEM |
-| Unbuntu | DHCP |
+| Ubuntu | DHCP |
 | Kali | Threat |
 | Pfsense | Firewall |
 | CentOS | Web services |
