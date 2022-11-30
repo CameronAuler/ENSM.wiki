@@ -7,8 +7,14 @@ Logstash supports over 50 [input plugins](https://www.elastic.co/guide/en/logsta
 Unlike many other data ingestion utilities, Logstash is able to process data using filters that utilize custom filtering functionality in addition to plugin filtering utilities such as [Grok](https://www.elastic.co/guide/en/logstash/current/plugins-filters-grok.html). With this capability, Logstash provides adaptative support for numerous projects and uses. The filtering capability paired with a large number of input formats makes Logstash one of the best tools for data ingestion.
 
 ## Output
+Much like the input filters, Logstash supports many different types of [output plugins](https://www.elastic.co/guide/en/logstash/current/output-plugins.html) that can be used to save data or pass formatted data to services/utilities for further processing. Logstash output also supports protocol functionality which allows Logstash to send data over a network after it has been processed. This functionality can be incredibly helpful if data that has been collected needs to be sent back over the network to a designated server. In the case of ENSM, the data will most likely be passed to the ENSM analysis engine through the following methods . . .
 
-
+- CSV
+- File
+- stdout
+- pipe
+- syslog
+- TCP
 
 ## Resources
 - [Logstash 101: Using Logstash in a Data Processing Pipeline](https://www.bmc.com/blogs/logstash-using-data-pipeline/)
