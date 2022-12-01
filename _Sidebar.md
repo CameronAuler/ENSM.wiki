@@ -1,7 +1,7 @@
 # [[ Home ]]
 - [[ Abstract, Problem, and Purpose ]]
 
-# [[ Research and Design ]]
+# Capstone Deliverables
 ### Capstone Design Projects
 - [[ Research and Design Project 1 ]]
    - [[ RnD1: Code ]]
@@ -12,6 +12,13 @@
    - [[ RnD2: Environment Setup ]]
    - [[ RnD2: Logstash Research ]]
 
+### Capstone Development Projects
+- [[ Dev Sprint 1: AI Model Design and Planning ]]
+- [[ Dev Sprint 2: Log Ingestion and Gathering Training Data ]]
+- [[ Dev Sprint 3: Training and Testing Phase 1 ]]
+- [[ Dev Sprint 4: Training and Testing Phase 2 ]]
+
+# [[ Research and Design ]]
 ### Research
 - [[ Text Book Sources ]]
 - [[ SIEM Development ]]
