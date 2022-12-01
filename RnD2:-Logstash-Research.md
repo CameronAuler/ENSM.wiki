@@ -1,0 +1,1 @@
+[Logstash documentation](https://github.com/CameronAuler/ENSM/wiki/Logstash)
