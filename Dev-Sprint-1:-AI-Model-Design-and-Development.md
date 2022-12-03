@@ -1,1 +1,1 @@
-Dev Sprint 1: AI Model Design and DEvelopment page
+Dev Sprint 1: AI Model Design and Development page
