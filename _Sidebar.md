@@ -13,7 +13,7 @@
    - [[ RnD2: Logstash Research ]]
 
 ### Capstone Development Projects
-- [[ Dev Sprint 1: AI Model Design and Planning ]]
+- [[ Dev Sprint 1: AI Model Design and Development ]]
 - [[ Dev Sprint 2: Log Ingestion and Gathering Training Data ]]
 - [[ Dev Sprint 3: Training and Testing Phase 1 ]]
 - [[ Dev Sprint 4: Training and Testing Phase 2 ]]
