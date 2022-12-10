@@ -56,5 +56,3 @@
 # [[ UI ]]
 
 # [[ Documentation ]]
-- [[ Full Stack Configuration ]]
-- [[ ENSM Only Configuration ]]
