@@ -23,6 +23,7 @@
 ### Research
 - [[ Text Book Sources ]]
 - [[ SIEM Development ]]
+- [[ Python for Linux System Administration ]]
 - [[ Python Socket Programming ]]
 - [[ Python Security and Performance ]]
 - [[ Python Logging ]]
