@@ -1,7 +1,7 @@
 # [[ Home ]]
 - [[ Abstract, Problem, and Purpose ]]
 
-# Capstone Deliverables
+# [[ Capstone Deliverables ]]
 ### Capstone Design Projects
 - [[ Research and Design Project 1 ]]
    - [[ RnD1: Code ]]
