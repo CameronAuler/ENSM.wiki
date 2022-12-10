@@ -2,8 +2,6 @@
 - [[ Abstract, Problem, and Purpose ]]
 
 # Capstone Deliverables
-[[ Capstone Deliverables ]]
-
 ### Capstone Design Projects
 - [[ Research and Design Project 1 ]]
    - [[ RnD1: Code ]]
@@ -22,7 +20,6 @@
 - [[ Dev Sprint 4: Training and Testing Phase 2 ]]
 
 # Research and Design
-[[ Research and Design ]]
 ### Research
 - [[ Text Book Sources ]]
 - [[ SIEM Development ]]
