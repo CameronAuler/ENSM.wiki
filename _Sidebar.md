@@ -11,6 +11,7 @@
 - [[ Research and Design Project 2 ]]
    - [[ RnD2: Environment Setup ]]
    - [[ RnD2: Logstash Research ]]
+- [[ Final Demonstration ]]
 
 ### Capstone Development Sprints
 - [[ Development Dependency Table ]]
