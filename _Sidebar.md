@@ -1,5 +1,6 @@
 # [[ Home ]]
 - [[ Abstract, Problem, and Purpose ]]
+- [[ Background ]]
 
 # Capstone Deliverables
 ### Capstone Design Projects
