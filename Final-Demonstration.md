@@ -2,7 +2,7 @@
 - [[ Abstract, Problem, and Purpose ]]
 
 ## Background
-
+- [[ Background ]]
 
 ## Research and Design Project 1
 - [[ RnD1: Code ]]
