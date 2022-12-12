@@ -6,6 +6,7 @@
 
 ## Research and Design Project 1
 - [[ RnD1: Code ]]
+   - [Scripts Demo Video](https://drive.google.com/file/d/1zaLgH_2LFVVWQQP4CMBlCyEbF5u8tfSt/view?usp=sharing)
 - [[ RnD1: Environment Prototyping ]]
 - [[ RnD1: Logstash Export ]]
 
