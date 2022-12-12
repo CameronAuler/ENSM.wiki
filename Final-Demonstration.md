@@ -13,6 +13,9 @@
 - [[ RnD2: Environment Setup ]]
 - [[ RnD2: Logstash Research ]]
 
+## Dependencies
+- [[ Development Dependency Table ]]
+
 ## Next Semester
 - [Dev Sprint 1: AI Model Design and Development](https://github.com/CameronAuler/ENSM/milestone/6)
 - [Dev Sprint 2: Log Ingestion and Gathering Training Data](https://github.com/CameronAuler/ENSM/milestone/7)
