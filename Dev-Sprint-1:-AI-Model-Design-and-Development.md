@@ -1,2 +1,2 @@
 ## Dev Sprint 1 Tasks
- - [ ] Task 1
+ - [ ] Develop a list of decision nodes(*flags, identifiers, etc.*) to combine into layers.
