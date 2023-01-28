@@ -5,3 +5,8 @@
 
 ## Decision Nodes/Flags
 - 
+
+## Resources
+- [Log Analysis Basics](https://pestleanalysis.com/log-analysis/)
+- [Log file analysis: What to look for](https://log-hero.com/docs/beginners-guide-to-log-file-analysis)
+- [Log Analysis flags](https://www.sans.org/brochure/course/log-management-in-depth/6)
