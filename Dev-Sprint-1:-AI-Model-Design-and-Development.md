@@ -7,6 +7,9 @@ In the first development sprint for ENSM, we will be focussing on the design and
 - [ ] Design the coding structure to maintain project organization and best fit the needs of the AI model.
 - [ ] Start programming
 
+## Assets
+- [Dev Sprint 1 Project Board](https://github.com/users/CameronAuler/projects/5/views/1?filterQuery=milestone%3A%22Dev+Sprint+1%3A+AI+Model+Design+and+Development%22)
+
 ## Decision Nodes/Flags
 - Abnormal URLs, URL query strings and fragments, and HTTP requests.
 - Unrecognised user agents
