@@ -5,7 +5,7 @@ In the first development sprint for ENSM, we will be focussing on the design and
 - [ ] Develop a list of decision nodes(*flags, identifiers, etc.*) to combine into neural layers. These decision nodes will filter data through the parameters that the AI has developed for analysis and threat identification.
 - [ ] Map out the neural network and test the logic to make sure the model fully covers each of the areas of security that we have chosen.
 - [ ] Design the coding structure to maintain project organization and best fit the needs of the AI model.
-- [ ] Start programming
+- [ ] Complete the code for the AI Model
 
 ## Assets
 - [Dev Sprint 1 Project Board](https://github.com/users/CameronAuler/projects/5/views/1?filterQuery=milestone%3A%22Dev+Sprint+1%3A+AI+Model+Design+and+Development%22)
