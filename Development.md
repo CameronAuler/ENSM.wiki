@@ -1,5 +1,3 @@
-Analysis Engine Dev
-
 ## Resources
 
 ### Analysis Engine
