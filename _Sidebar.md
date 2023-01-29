@@ -21,6 +21,9 @@
 - [[ Dev Sprint 3: Training and Testing Phase 1 ]]
 - [[ Dev Sprint 4: Training and Testing Phase 2 ]]
 
+### Capstone Reflections
+- [[ Implementation Reflection - 1/30/23 ]]
+
 # Research and Design
 ### Research
 - [[ Text Book Sources ]]
