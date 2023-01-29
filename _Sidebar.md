@@ -22,7 +22,7 @@
 - [[ Dev Sprint 4: Training and Testing Phase 2 ]]
 
 ### Capstone Reflections
-- [[ Weekly Implementation Reflection - week 2 ]]
+- [[ Week 2 Implementation Reflection ]]
 
 # Research and Design
 ### Research
