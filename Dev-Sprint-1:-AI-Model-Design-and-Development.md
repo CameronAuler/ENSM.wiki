@@ -20,6 +20,8 @@ In the first development sprint for ENSM, we will be focussing on the design and
 
 ## Development Resources
 - [[ Development ]]
+- [[ Neural Networks ]]
+- [[ PyTorch ]]
 
 ## Resources
 - [Log Analysis Basics](https://pestleanalysis.com/log-analysis/)
