@@ -1,8 +1,11 @@
-## Dev Sprint 1 Tasks
- - [ ] Develop a list of decision nodes(*flags, identifiers, etc.*) to combine into layers. These decision nodes will filter data through the parameters that the AI has developed for analysis and threat identification.
-- [ ] Map out the neural network and test the logic
+## Overview
+In the first development sprint for ENSM, we will be focussing on the design and development of the AI analysis engine. The design aspect is the most critical part of this sprint because it lays out exactly what the AI model will be and provides a blueprint for development rather than starting with development and using a trial-and-error method.
+
+## Objectives
+- [ ] Develop a list of decision nodes(*flags, identifiers, etc.*) to combine into neural layers. These decision nodes will filter data through the parameters that the AI has developed for analysis and threat identification.
+- [ ] Map out the neural network and test the logic to make sure the model fully covers each of the areas of security that we have chosen.
+- [ ] Design the coding structure to maintain project organization and best fit the needs of the AI model.
 - [ ] Start programming
-- [ ] Start Gathering Training Logs
 
 ## Decision Nodes/Flags
 - Abnormal URLs, URL query strings and fragments, and HTTP requests.
