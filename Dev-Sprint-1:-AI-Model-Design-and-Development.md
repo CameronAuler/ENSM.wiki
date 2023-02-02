@@ -21,6 +21,7 @@ In the first development sprint for ENSM, we will be focussing on the design and
 ## Data Sets
 - [Awesome-Cybersecurity-Datasets](https://github.com/shramos/Awesome-Cybersecurity-Datasets#network-traffic)
 - [EDGAR Log File Data Sets](https://www.sec.gov/about/data/edgar-log-file-data-sets)
+- [Top 10 Datasets For Cybersecurity Projects](https://analyticsindiamag.com/top-10-datasets-for-cybersecurity-projects/)
 
 ## Development Resources
 - [[ Development ]]
