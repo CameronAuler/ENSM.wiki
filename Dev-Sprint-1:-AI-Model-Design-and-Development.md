@@ -37,3 +37,5 @@ In the first development sprint for ENSM, we will be focussing on the design and
 - [Log file analysis: What to look for](https://log-hero.com/docs/beginners-guide-to-log-file-analysis)
 - [Log Analysis flags](https://www.sans.org/brochure/course/log-management-in-depth/6)
 - [Machine Learning for Log Analysis](https://www.youtube.com/watch?v=5aovmNf3s2Q)
+- [How to Analyze Logs Using Artificial Intelligence](https://www.logicmonitor.com/blog/how-to-analyze-logs-using-artificial-intelligence)
+- [Log Analysis with Machine Learning: An Automated Approach to Analyzing Logs Using ML/AI](https://www.zebrium.com/blog/part-1-machine-learning-for-logs)
