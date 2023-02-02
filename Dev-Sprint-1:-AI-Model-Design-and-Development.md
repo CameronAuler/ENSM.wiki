@@ -24,6 +24,9 @@ In the first development sprint for ENSM, we will be focussing on the design and
 - [Top 10 Datasets For Cybersecurity Projects](https://analyticsindiamag.com/top-10-datasets-for-cybersecurity-projects/)
 - [Real-CyberSecurity-Datasets](https://github.com/gfek/Real-CyberSecurity-Datasets)
 
+## Most Promising Data Sets
+[Comprehensive, Multi-Source Cyber-Security Events](https://csr.lanl.gov/data/cyber1/)
+
 ## Development Resources
 - [[ Development ]]
 - [[ Neural Networks ]]
@@ -33,3 +36,4 @@ In the first development sprint for ENSM, we will be focussing on the design and
 - [Log Analysis Basics](https://pestleanalysis.com/log-analysis/)
 - [Log file analysis: What to look for](https://log-hero.com/docs/beginners-guide-to-log-file-analysis)
 - [Log Analysis flags](https://www.sans.org/brochure/course/log-management-in-depth/6)
+- [Machine Learning for Log Analysis](https://www.youtube.com/watch?v=5aovmNf3s2Q)
