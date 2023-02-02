@@ -18,6 +18,10 @@ In the first development sprint for ENSM, we will be focussing on the design and
 - Sudo actions
 - service failures
 
+## Data Sets
+- [Awesome-Cybersecurity-Datasets](https://github.com/shramos/Awesome-Cybersecurity-Datasets#network-traffic)
+- [EDGAR Log File Data Sets](https://www.sec.gov/about/data/edgar-log-file-data-sets)
+
 ## Development Resources
 - [[ Development ]]
 - [[ Neural Networks ]]
