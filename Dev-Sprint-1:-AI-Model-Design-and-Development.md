@@ -23,6 +23,7 @@ In the first development sprint for ENSM, we will be focussing on the design and
 - [EDGAR Log File Data Sets](https://www.sec.gov/about/data/edgar-log-file-data-sets)
 - [Top 10 Datasets For Cybersecurity Projects](https://analyticsindiamag.com/top-10-datasets-for-cybersecurity-projects/)
 - [Real-CyberSecurity-Datasets](https://github.com/gfek/Real-CyberSecurity-Datasets)
+- [UCI Machine Learning Repo](https://archive.ics.uci.edu/ml/index.php)
 
 ## Most Promising Data Sets
 - [Comprehensive, Multi-Source Cyber-Security Events](https://csr.lanl.gov/data/cyber1/)
