@@ -3,3 +3,5 @@ During week 3, I deeply explored deep learning and how our AI model will be set 
 [ReLU vs. Leaky ReLU Activation Function](https://youtube.com/clip/Ugkx0sHzCE1mUTPyuB_42X85GFIEiI4dksOh)
 
 From the information learned in the research that I conducted this week, we have developed a version 0.1 prototype that we will use to create our first working prototype in week 4.
+
+[Leaky ReLU](https://paperswithcode.com/method/leaky-relu)
