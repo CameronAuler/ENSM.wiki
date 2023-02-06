@@ -10,7 +10,7 @@ From the information learned in the research that I conducted this week, we have
 
 Sam:
 
-This week, I spent time working through a "Pytorch in a Day" online lesson from Daniel Bourke along with supplementary theory videos where needed. This tutorial is code oriented and is really giving me a great baseline for understanding how to actually code Ai in Pytorch. My aim with this is to supplement Cam's deep dive into theory with code that can achieve everything he has spent time learning. Since this project is so big, I figured we could not individually just learn everything needed; I broke down my part into a dive into the language library itsel. This has left me with many questions about the theory behind my code, but I feel that Cam's knowledge will balance out any confusion we run into, and vice versa. 
+This week, I spent time working through a "Pytorch in a Day" online lesson from Daniel Bourke along with supplementary theory videos where needed. This tutorial is code oriented and is really giving me a great baseline for understanding how to actually code Ai in Pytorch. My aim with this is to supplement Cam's deep dive into theory with code that can achieve everything he has spent time learning. Since this project is so big, I figured we could not individually just learn everything needed; I broke down my part into a dive into the language library itself. This has left me with many questions about the theory behind my code, but I feel that Cam's knowledge will balance out any confusion we run into, and vice versa. 
 
 Project notes from this week:
 
