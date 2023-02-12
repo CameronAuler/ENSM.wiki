@@ -43,7 +43,6 @@ The [Unified Host and Network Data Set](https://csr.lanl.gov/data/2017/).
 
 ![](https://github.com/CameronAuler/ENSM/blob/4f10d9eb35f1704f87485e28b04e421b02c00eed/Files/Unified%20Host%20and%20Network%20Data%20Set.png)
 
-## AI and Machine Learning
 ## What is Machine Learning?
 Machine learning (ML) is the process of translating data into a numerical representation and then finding patterns within those numbers. Rather than taking an input and a set of rules to produce an output like regular programming, machine learning takes the input and the output to produce the rules as accurately as possible. Machine learning is a sub-field within the broader field of artificial intelligence.
 
@@ -66,10 +65,10 @@ Machine learning is typically used for structured data. If the data can be split
 | Support Vector Machine | Transformers |
 > There are many more algorithms, these are just the most common.
 
-
-
+## Deep Learning
 Deep learning is a subfield of machine learning that is concerned with algorithms inspired by the structure and function of the brain, called artificial neural networks. Deep learning models consist of multiple layers of interconnected nodes, called artificial neurons, which process information in a way that is meant to resemble the workings of the human brain. These models are trained using large amounts of data and an optimization algorithm to make predictions or decisions based on input data.
 
+## The Leaky ReLU Activation Function
 The leaky ReLU (rectified linear unit) activation function is one of the most commonly used activation functions in deep learning. It is a non-linear function that is applied element-wise to the output of each neuron in a neural network layer. The purpose of the activation function is to introduce non-linearity into the output of each neuron, allowing the neural network to learn complex relationships between inputs and outputs.
 
 The leaky ReLU activation function is similar to the standard ReLU activation function, which outputs 0 for negative input values and the input value for positive input values. The leaky ReLU function, on the other hand, allows a small, non-zero gradient for negative input values, which helps to mitigate the problem of the dying ReLU. The dying ReLU problem refers to a situation where some neurons in a neural network can become stuck in the "off" state, with a zero activation and gradient, leading to poor performance.
