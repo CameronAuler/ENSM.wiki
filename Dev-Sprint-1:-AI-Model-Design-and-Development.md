@@ -35,9 +35,6 @@ To help us develop our neural network design we researched possible anomalies or
 - [Comprehensive, Multi-Source Cyber-Security Events](https://csr.lanl.gov/data/cyber1/)
 - [Unified Host and Network Data Set](https://csr.lanl.gov/data/2017/)
 
-## Developing a Prototype
-- install PyTorch in a virtual environment: [Installing PyTorch](https://www.youtube.com/watch?v=wCuJncQsXxI)
-
 ## Development Resources
 - [[ Development ]]
 - [[ Neural Networks ]]
