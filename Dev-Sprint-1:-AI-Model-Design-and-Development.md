@@ -34,8 +34,12 @@ While researching data sets for any that align with the purposes of ENSM I came 
 - [UCI Machine Learning Repo](https://archive.ics.uci.edu/ml/index.php)
 
 ## Most Promising Data Sets
+
+
 - [Comprehensive, Multi-Source Cyber-Security Events](https://csr.lanl.gov/data/cyber1/)
-- [Unified Host and Network Data Set](https://csr.lanl.gov/data/2017/)
+
+The [Unified Host and Network Data Set](https://csr.lanl.gov/data/2017/) is a huge collection of logs from a specific institution. These events have been anonymized, but they remain usable for machine learning.
+![](https://github.com/CameronAuler/ENSM/blob/4f10d9eb35f1704f87485e28b04e421b02c00eed/Files/Unified%20Host%20and%20Network%20Data%20Set.png)
 
 ## Development Resources
 - [[ Development ]]
