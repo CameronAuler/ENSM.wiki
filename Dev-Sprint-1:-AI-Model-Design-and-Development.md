@@ -61,6 +61,11 @@ where "alpha" is a small, positive value, typically set to 0.01. This value dete
 In summary, the leaky ReLU activation function is a commonly used activation function in deep learning that helps to overcome the problem of the dying ReLU and improve the performance of neural networks. By introducing a small, non-zero gradient for negative input values, the leaky ReLU function allows for more information to flow through the network, allowing it to learn complex relationships between inputs and outputs.
 
 This is a link to my notes on [Machine Learning and Deep Learning](https://github.com/CameronAuler/AI/wiki/Machine-Learning-and-Deep-Learning).
+- [LEAKYRELU - PyTorch](https://pytorch.org/docs/stable/generated/torch.nn.LeakyReLU.html)
+- [Leaky ReLU Function](https://machinelearning.wtf/terms/leaky-relu/)
+
+
+
 
 ## Development Troubleshooting
 When attempting to install Pytorch and Tensorflow Python version 3.11 did not support those tools and I couldn't quite figure out how to switch between different python versions. I tried adding Python 3.9 and 3.10 to the environment variables path, but it did not work. The following resources were used while trying to solve this issue.
@@ -68,6 +73,7 @@ When attempting to install Pytorch and Tensorflow Python version 3.11 did not su
 - [This video did not address my problem.](https://www.youtube.com/watch?v=wCuJncQsXxI)
 - [Tools I needed to download for PyTorch](https://developer.nvidia.com/cuda-11-6-0-download-archive?target_os=Windows&target_arch=x86_64&target_version=11&target_type=exe_local)
 - [PyTorch Download Site](https://pytorch.org/get-started/locally/)
+- [Activation Functions: Sigmoid, Tanh, ReLU, Leaky ReLU, Softmax](https://medium.com/@cmukesh8688/activation-functions-sigmoid-tanh-relu-leaky-relu-softmax-50d3778dcea5)
 
 ## Development Resources
 - [[ Development ]]
