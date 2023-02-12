@@ -62,6 +62,13 @@ In summary, the leaky ReLU activation function is a commonly used activation fun
 
 This is a link to my notes on [Machine Learning and Deep Learning](https://github.com/CameronAuler/AI/wiki/Machine-Learning-and-Deep-Learning).
 
+## Development Troubleshooting
+When attempting to install Pytorch and Tensorflow Python version 3.11 did not support those tools and I couldn't quite figure out how to switch between different python versions. I tried adding Python 3.9 and 3.10 to the environment variables path, but it did not work. The following resources were used while trying to solve this issue.
+
+- [This video did not address my problem.](https://www.youtube.com/watch?v=wCuJncQsXxI)
+- [Tools I needed to download for PyTorch](https://developer.nvidia.com/cuda-11-6-0-download-archive?target_os=Windows&target_arch=x86_64&target_version=11&target_type=exe_local)
+- [PyTorch Download Site](https://pytorch.org/get-started/locally/)
+
 ## Development Resources
 - [[ Development ]]
 - [[ Neural Networks ]]
