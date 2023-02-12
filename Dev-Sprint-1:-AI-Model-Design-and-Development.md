@@ -81,7 +81,7 @@ f(x) = alpha * x for x < 0
 ```
 where "alpha" is a small, positive value, typically set to 0.01. This value determines the slope of the function for negative input values, allowing a small amount of information to flow through the neuron even when the input is negative.
 
-In summary, the leaky ReLU activation function is a commonly used activation function in deep learning that helps to overcome the problem of the dying ReLU and improve the performance of neural networks. By introducing a small, non-zero gradient for negative input values, the leaky ReLU function allows for more information to flow through the network, allowing it to learn complex relationships between inputs and outputs.
+The leaky ReLU activation function is a commonly used activation function in deep learning that helps to overcome the problem of the dying ReLU and improve the performance of neural networks. By introducing a small, non-zero gradient for negative input values, the leaky ReLU function allows for more information to flow through the network, allowing it to learn complex relationships between inputs and outputs.
 
 - [LEAKYRELU - PyTorch](https://pytorch.org/docs/stable/generated/torch.nn.LeakyReLU.html)
 - [Leaky ReLU Function](https://machinelearning.wtf/terms/leaky-relu/)
