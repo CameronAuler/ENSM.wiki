@@ -1,3 +1,5 @@
+[Dev Sprint 1 Project Board](https://github.com/users/CameronAuler/projects/5/views/1?filterQuery=milestone%3A%22Dev+Sprint+1%3A+AI+Model+Design+and+Development%22)
+
 ## Overview
 In the first development sprint for ENSM, our goal was to focus on the design and development of the AI analysis engine. The design aspect is the most critical part of this sprint because it lays out exactly what the AI model will be and provides a blueprint for development rather than starting with development and using a trial-and-error method. As we started to develop code we quickly came to realize that we needed to learn more about applying ML and AI using programming. While we were doing research we found a promising data set that we are able to use for the training phase of development. This was the objective of the next sprint. This data contains security event logs with data from simulated attacks. This will provide excellent training data for the ENSM AI.
 
@@ -11,9 +13,6 @@ In the first development sprint for ENSM, our goal was to focus on the design an
 - [x] Identify an activation function (*Leaky/modified ReLU function*)
 - [x] Decide that Keras is a better option than PyTorch and TensorFlow.
 - [x] Continue research into AI development for log analysis.
-
-## Assets
-- [Dev Sprint 1 Project Board](https://github.com/users/CameronAuler/projects/5/views/1?filterQuery=milestone%3A%22Dev+Sprint+1%3A+AI+Model+Design+and+Development%22)
 
 ## Decision Nodes/Flags
 - Abnormal URLs, URL query strings and fragments, and HTTP requests.
