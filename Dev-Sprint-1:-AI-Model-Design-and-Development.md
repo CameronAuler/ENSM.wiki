@@ -44,6 +44,30 @@ The [Unified Host and Network Data Set](https://csr.lanl.gov/data/2017/).
 ![](https://github.com/CameronAuler/ENSM/blob/4f10d9eb35f1704f87485e28b04e421b02c00eed/Files/Unified%20Host%20and%20Network%20Data%20Set.png)
 
 ## AI and Machine Learning
+## What is Machine Learning?
+Machine learning (ML) is the process of translating data into a numerical representation and then finding patterns within those numbers. Rather than taking an input and a set of rules to produce an output like regular programming, machine learning takes the input and the output to produce the rules as accurately as possible. Machine learning is a sub-field within the broader field of artificial intelligence.
+
+![](https://github.com/CameronAuler/AI/blob/66f39d141f799a70033f357ecfbaf966c56e053c/images/AI%20fields%20chart.png)
+
+## Why use Machine Learning?
+If a simple rule-based system can be built for the problem you are trying to solve that doesn't require ML then that is what should be done; ML should only be used when it is applicable. Some applications of ML include problems with long lists of rules, continually changing environments, and discovering insights with large collections of data.
+
+ML should not be used when the process or pattern needs to be explained, traditional programming would be more effective/efficient, errors are unacceptable, and when there is not much data available. ML models can be incredibly complex and require a lot of data to be trained properly. ML output is also unpredictable.
+
+## Machine Learning vs. Deep Learning
+Machine learning is typically used for structured data. If the data can be split into rows and columns then use ML. A common example algorithm would be a gradient-boosted machine ([eXtreme Gradient Boosting](https://github.com/dmlc/xgboost)). Deep learning (DL) is typically used for unstructured data such as images and natural language (text). Deep learning processes this data using algorithms called [[ neural networks ]]. Some common algorithms for ML and DL include . . .
+
+| ML Algorithms (shallow algorithms) | DL Algorithms |
+| ------------- | ------------- |
+| Random Forest | Neural Networks |
+| Gradient Boosted Models | Fully Connected Neural Networks |
+| Naive Bayes | Convolutional Neural Network |
+| Nearest Neighbor | Recurrent Neural Network |
+| Support Vector Machine | Transformers |
+> There are many more algorithms, these are just the most common.
+
+
+
 Deep learning is a subfield of machine learning that is concerned with algorithms inspired by the structure and function of the brain, called artificial neural networks. Deep learning models consist of multiple layers of interconnected nodes, called artificial neurons, which process information in a way that is meant to resemble the workings of the human brain. These models are trained using large amounts of data and an optimization algorithm to make predictions or decisions based on input data.
 
 The leaky ReLU (rectified linear unit) activation function is one of the most commonly used activation functions in deep learning. It is a non-linear function that is applied element-wise to the output of each neuron in a neural network layer. The purpose of the activation function is to introduce non-linearity into the output of each neuron, allowing the neural network to learn complex relationships between inputs and outputs.
@@ -60,7 +84,6 @@ where "alpha" is a small, positive value, typically set to 0.01. This value dete
 
 In summary, the leaky ReLU activation function is a commonly used activation function in deep learning that helps to overcome the problem of the dying ReLU and improve the performance of neural networks. By introducing a small, non-zero gradient for negative input values, the leaky ReLU function allows for more information to flow through the network, allowing it to learn complex relationships between inputs and outputs.
 
-This is a link to my notes on [Machine Learning and Deep Learning](https://github.com/CameronAuler/AI/wiki/Machine-Learning-and-Deep-Learning).
 - [LEAKYRELU - PyTorch](https://pytorch.org/docs/stable/generated/torch.nn.LeakyReLU.html)
 - [Leaky ReLU Function](https://machinelearning.wtf/terms/leaky-relu/)
 - [Activation Functions: Sigmoid, Tanh, ReLU, Leaky ReLU, Softmax](https://medium.com/@cmukesh8688/activation-functions-sigmoid-tanh-relu-leaky-relu-softmax-50d3778dcea5)
