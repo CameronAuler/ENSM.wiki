@@ -1,5 +1,5 @@
 ## Overview
-In the first development sprint for ENSM, we will be focussing on the design and development of the AI analysis engine. The design aspect is the most critical part of this sprint because it lays out exactly what the AI model will be and provides a blueprint for development rather than starting with development and using a trial-and-error method.
+In the first development sprint for ENSM, our goal was to focus on the design and development of the AI analysis engine. The design aspect is the most critical part of this sprint because it lays out exactly what the AI model will be and provides a blueprint for development rather than starting with development and using a trial-and-error method. As we started to develop code we quickly came to realize that we needed to learn more about applying ML and AI using programming. While we were doing research we found a promising data set that we are able to use for the training phase of development. This was the objective of the next sprint. This data contains security event logs with data from simulated attacks. This will provide excellent training data for the ENSM AI.
 
 ## Objectives
 - [ ] Develop a list of decision nodes(*flags, identifiers, etc.*) to combine into neural layers. These decision nodes will filter data through the parameters that the AI has developed for analysis and threat identification.
