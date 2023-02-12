@@ -79,6 +79,9 @@ The leaky ReLU activation function is defined as:
 f(x) = alpha * x for x < 0
        x for x >= 0
 ```
+
+![](https://github.com/CameronAuler/ENSM/blob/fbb2806789c6f93369128add63522a4a97198314/Files/Leaky%20ReLU.png)
+
 where "alpha" is a small, positive value, typically set to 0.01. This value determines the slope of the function for negative input values, allowing a small amount of information to flow through the neuron even when the input is negative.
 
 The leaky ReLU activation function is a commonly used activation function in deep learning that helps to overcome the problem of the dying ReLU and improve the performance of neural networks. By introducing a small, non-zero gradient for negative input values, the leaky ReLU function allows for more information to flow through the network, allowing it to learn complex relationships between inputs and outputs.
