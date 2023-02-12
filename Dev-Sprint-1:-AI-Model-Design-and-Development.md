@@ -15,7 +15,7 @@ In the first development sprint for ENSM, our goal was to focus on the design an
 - [x] Continue research into AI development for log analysis.
 
 ## Decision Nodes/Flags
-To help us develop our neural network design we researched possible anomalies or metadata items to analyze. These will become the Neurons that make up the hidden layers of the ENSM neural network.
+To help us develop our neural network design we researched possible anomalies or metadata items to analyze. These will become the Neurons that make up the hidden layers of the ENSM neural network. The flags that these nodes will act as have a threshold with a ceiling and floor value. Any logs with values outside the threshold get flagged.
 
 - Abnormal URLs, URL query strings and fragments, and HTTP requests.
 - Unrecognised user agents
@@ -25,6 +25,8 @@ To help us develop our neural network design we researched possible anomalies or
 - service failures
 
 ## Data Sets
+While researching data sets for any that align with the purposes of ENSM I came across some good databases filled with datasets. The following links are for those data bases or good cybersecurity datasets.
+
 - [Awesome-Cybersecurity-Datasets](https://github.com/shramos/Awesome-Cybersecurity-Datasets#network-traffic)
 - [EDGAR Log File Data Sets](https://www.sec.gov/about/data/edgar-log-file-data-sets)
 - [Top 10 Datasets For Cybersecurity Projects](https://analyticsindiamag.com/top-10-datasets-for-cybersecurity-projects/)
