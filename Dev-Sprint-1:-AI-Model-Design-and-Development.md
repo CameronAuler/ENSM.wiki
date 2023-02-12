@@ -15,6 +15,8 @@ In the first development sprint for ENSM, our goal was to focus on the design an
 - [x] Continue research into AI development for log analysis.
 
 ## Decision Nodes/Flags
+To help us develop our neural network design we researched possible anomalies or metadata items to analyze. These will become the Neurons that make up the hidden layers of the ENSM neural network.
+
 - Abnormal URLs, URL query strings and fragments, and HTTP requests.
 - Unrecognised user agents
 - HTTP failed authentication codes(401, 403), invalid request codes(400), internal server error(500).
