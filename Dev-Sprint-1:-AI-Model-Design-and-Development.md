@@ -43,6 +43,9 @@ The [Unified Host and Network Data Set](https://csr.lanl.gov/data/2017/) is a hu
 
 ![](https://github.com/CameronAuler/ENSM/blob/4f10d9eb35f1704f87485e28b04e421b02c00eed/Files/Unified%20Host%20and%20Network%20Data%20Set.png)
 
+## AI and Machine Learning
+This is a link to my notes on [Machine Learning and Deep Learning](https://github.com/CameronAuler/AI/wiki/Machine-Learning-and-Deep-Learning).
+
 ## Development Resources
 - [[ Development ]]
 - [[ Neural Networks ]]
