@@ -131,7 +131,65 @@ There are other methods to do so if you want to create something less manually:
 * Zeros  Tensors -> ` Zeros = torch.zeros(size=(3,4)) ` (This would create a tensor of the described dimensions simply full of zeroes, useful for recreating the shapes of existing tensors)
 * Ones Tensors -> ` Ones = torch.ones(size=(3,4)) `
 * Tensors at a range -> ` tensor = torch.arange(1,12) ` can also use built in functionalities: ` tensor = torch.arange(start=1, end=1100, step=77) `
-* 
+* Tensors like (creates a tensor mimicking the shape of an existing tensor) -> ` tensorcopy = torch.zeros_like(input= existingtensorname) ` 
+
+These are the main ways of creating tensors, but there are combinations of them that you can use that gives you excellent control over your data. 
+
+When using PyTorch, and tensors therein, the datatype of the tensors are incredibly important. 
+
+The three most common errors when dealing with Tensors are as follows:
+1. Tensors not the right datatype
+2. Tensors not the right shape
+3. Tensors not on the right device 
+
+(More on shape and device later)
+
+There are many datatypes that tensors can be, for the sake of space, I will provide a link to them instead of writing them all out:
+
+* Datatypes: https://pytorch.org/docs/stable/tensors.html 
+
+Certain datatypes have limitations on the operations you can conduct on them; the best way to understand which have these limitations is simply to experiment with them.
+
+With that being said, it is important to know that PyTorch gives you control over the datatypes of your tensors.
+
+To create a tensor of a defined data type, do as follows:
+
+* float_32_tensor = torch.tensor([3,6,9], dtype = torch.float32)
+
+You can find the datatype of a tensor by doing as follows:
+
+* tensor.dtype
+
+You can even change the datatype of an existing tensor like so:
+
+* newtensor = oldtensor.type(torch.float16)
+
+This syntax can be used to find other attributes of tensors:
+
+* tensor.dtype
+* tensor.shape
+* tensor.device
+
+As mentioned above, tensors have attributes of device and shape:
+
+* Shape describes the dimensions of a tensor, such as the 3 by 4 we created above. 
+* Device describes what device the tensor is operating on, such as cpu, gpu, or tpu. 
+
+Now what exactly is the shape of a tensor?
+
+The shape of a tensor is the description of its dimensions.
+
+For a great explanation, i will provide you with this screenshot of a post I found on stack overflow that words it very nicely:
+
+![image](https://user-images.githubusercontent.com/65420134/218377120-b0f83ad9-c425-414d-b8bf-0b4c33d6e9e9.png)
+
+The device of a tensor describes the computational object that will be handling its operations. This can be CPU, GPU, or TPU (tensor processing unit, yes they have those specifically for math like this)
+
+IT IS IMPORTANT TO NOTE THAT TENSORS MUST BE ON THE SAME DEVICE TO OPERATE WIH EACH OTHER
+
+
+
+
 
 
 
