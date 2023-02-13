@@ -119,7 +119,7 @@ It is easier to describe this using an example:
 
 As you can see, a Tensor is an array of arrays, these arrays vary in size and can be almost any size, so long as the dimensions described work mathematically.
 
-In PyTorch, to create a tensor, write as follows:
+To create a PyTorch tensor write as follows:
 
 `Tensor = torch.tensor([[1,2,3], [3,6,9], [2,4,6]]])`
 
@@ -154,21 +154,21 @@ With that being said, it is important to know that PyTorch gives you control ove
 
 To create a tensor of a defined data type, do as follows:
 
-* float_32_tensor = torch.tensor([3,6,9], dtype = torch.float32)
+* ` float_32_tensor = torch.tensor([3,6,9], dtype = torch.float32) `
 
 You can find the datatype of a tensor by doing as follows:
 
-* tensor.dtype
+* ` tensor.dtype `
 
 You can even change the datatype of an existing tensor like so:
 
-* newtensor = oldtensor.type(torch.float16)
+* ` newtensor = oldtensor.type(torch.float16) `
 
 This syntax can be used to find other attributes of tensors:
 
-* tensor.dtype
-* tensor.shape
-* tensor.device
+* ` tensor.dtype `
+* ` tensor.shape `
+* ` tensor.device `
 
 As mentioned above, tensors have attributes of device and shape:
 
@@ -179,13 +179,68 @@ Now what exactly is the shape of a tensor?
 
 The shape of a tensor is the description of its dimensions.
 
-For a great explanation, i will provide you with this screenshot of a post I found on stack overflow that words it very nicely:
+For a great explanation, I will provide you with this screenshot of a post I found on stack overflow that words it very nicely:
 
 ![image](https://user-images.githubusercontent.com/65420134/218377120-b0f83ad9-c425-414d-b8bf-0b4c33d6e9e9.png)
 
 The device of a tensor describes the computational object that will be handling its operations. This can be CPU, GPU, or TPU (tensor processing unit, yes they have those specifically for math like this)
 
 IT IS IMPORTANT TO NOTE THAT TENSORS MUST BE ON THE SAME DEVICE TO OPERATE WIH EACH OTHER
+
+### Tensor Operations
+
+Now that we know how to create tensors and find out their attributes, its time to examine how they interact with each other:
+
+Tensor Operations:
+* Addition
+* Subtraction
+* Multiplication (element-wise)
+* Division
+* Tensor Multiplication
+
+The best way to show how these work is with examples:
+
+Addition:
+
+* ` tensor + 10 ` would yield the original tensor with ten added to every element
+
+Subtraction;
+
+* ` tensor - 10 ` would yield the original tensor with ten subtracted from every element
+
+Multiplication (element-wise):
+
+* ` tensor * 10 ` would yield the original tensor with every element multiplied by 10
+
+Division:
+
+* ` tensor / 10 ` would yield the original tensor with every element divided by 10
+
+Pretty simple!
+
+Matrix Multiplication (or dot product) is a bit more complicated.
+
+I would advise you to go to this site and use the example to understand how this works:
+
+* Example: https://www.mathsisfun.com/algebra/matrix-multiplying.html 
+
+### functions are optimized and faster
+
+Useful visualization tool: http://matrixmultiplication.xyz/ 
+
+### Rules that need to be satisfied for matrix multiplication:
+
+### 1. inner dimensions must match:
+- (3,2) @ (3,2) wont work
+- (2,3) @ (3,2) will work
+- (3,2) @ (2,3) will work 
+
+2. The resulting matrix has the shape of the outer dimensions:
+- (2,3) @ (3,2) -> (2,2)
+- (3,2) @ (2,3) -> (3,3)
+
+### one of the most common errors are shape errors
+
 
 
 
