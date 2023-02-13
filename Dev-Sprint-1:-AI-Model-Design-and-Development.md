@@ -260,7 +260,7 @@ There are other tensor manipulation abilities in PyTorch, and they are very impo
 
 This is only a basic rundown of my findings. For a full interactive jupiter notebook, click here:
 
-* 
+* [Notebook](https://github.com/CameronAuler/ENSM/blob/main/Files/Research/00_Pytorch.ipynb)
 
 
 
