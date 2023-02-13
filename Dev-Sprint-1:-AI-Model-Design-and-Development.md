@@ -93,6 +93,55 @@ The leaky ReLU activation function is a commonly used activation function in dee
 - [Activation Functions: Sigmoid, Tanh, ReLU, Leaky ReLU, Softmax](https://medium.com/@cmukesh8688/activation-functions-sigmoid-tanh-relu-leaky-relu-softmax-50d3778dcea5)
 - [The Dying ReLU Problem, Clearly Explained](https://towardsdatascience.com/the-dying-relu-problem-clearly-explained-42d0c54e0d24)
 
+## PyTorch
+
+PyTorch is a machine learning framework that was based off of the existing Torch library. It was released in September of 2016 and is one of the leading machine learning frameworks in use. As you could guess, PyTorch uses Python, so the ability to seamlessly integrate packages such as matplotlib (data manipulation and visualization package), scikit (data manipulation package), and numpy (mathematics package) makes the development process incredibly streamlined. These packages even synergize with each other with functions that convert datatypes back and forth seamlessly (Tensor -> numpy array and vice versa) using functions with the syntax `tensorname.numpy()`.
+
+### Fundamentals
+In order for a machine to learn, data presented must be put into a form that a computer understands; to do so we must make the data into numbers. In PyTorch, the conversion of data into numbers leads us right to Tensors. To effectively use PyTorch, or any deep learning and machine learning framework, it is essential to understand the fundamental datatypes used in this field, and Tensors are the main datatype.
+
+## Tensors
+
+The main datatypes used are as follows:
+
+* Scalars
+* Vectors
+* Matrices
+* Tensors
+
+While all of these are important to ML and DL, tensors will be the focal point of the rest of this fundamentals section.
+
+A Tensor is an algebraic object that describes a multilinear relationship between sets of algebraic objects related to a vector space. This essentially means that they can describe almost anything, given that it is possible for the data source to be broken down into numbers. 
+
+It is easier to describe this using an example:
+
+![image](https://user-images.githubusercontent.com/65420134/218373150-8a8cb321-1513-420b-906f-c4ea97cfafe3.png)
+
+As you can see, a Tensor is an array of arrays, these arrays vary in size and can be almost any size, so long as the dimensions described work mathematically.
+
+In PyTorch, to create a tensor, write as follows:
+
+`Tensor = torch.tensor([[1,2,3], [3,6,9], [2,4,6]]])`
+
+Very straightforward!
+
+There are other methods to do so if you want to create something less manually:
+
+* Random Tensors -> ` Tensor = torch.rand(3,4) ` (This would create a tensor with the dimensions 3 by 4)
+* Zeros  Tensors -> ` Zeros = torch.zeros(size=(3,4)) ` (This would create a tensor of the described dimensions simply full of zeroes, useful for recreating the shapes of existing tensors)
+* Ones Tensors -> ` Ones = torch.ones(size=(3,4)) `
+* Tensors at a range -> ` tensor = torch.arange(1,12) ` can also use built in functionalities: ` tensor = torch.arange(start=1, end=1100, step=77) `
+* 
+
+
+
+
+
+
+
+
+
+
 ## Development Troubleshooting
 When attempting to install Pytorch and Tensorflow Python version 3.11 did not support those tools and I couldn't quite figure out how to switch between different python versions. I tried adding Python 3.9 and 3.10 to the environment variables path, but it did not work. The following resources were used while trying to solve this issue.
 
