@@ -241,8 +241,26 @@ Useful visualization tool: http://matrixmultiplication.xyz/
 
 ### one of the most common errors are shape errors
 
+#### To fix shape issues, we can manipulate the shape of our tensors using transpose
 
+The transpose switches the axes or dimensions of a given tensor
 
+This uses the ` tensor.T ` to transpose. It basically flips the dimensions, so a (2,3) would become a (3,2) and vice versa. 
+
+There are other tensor manipulation abilities in PyTorch, and they are very important:
+
+### Reshaping, stacking, squeezing and unsqueezing tensors
+
+* reshaping - reshapes input tensor to a defined shape
+* view - return a view of an input tensor of a certain shape but keep the same memory as the original tensor 
+* Stacking - combine multiple tensors on top of each other (vstack) or side by side (hstack) https://pytorch.org/docs/stable/generated/torch.stack.html 
+* Squeeze - removes all 1 dimensions from a tensor
+* unsqueeze - add a 1 dimension to a tensor
+* permute - Return a view of the input with dimensions permuted (swapped) in a certain way
+
+This is only a basic rundown of my findings. For a full interactive jupiter notebook, click here:
+
+* 
 
 
 
