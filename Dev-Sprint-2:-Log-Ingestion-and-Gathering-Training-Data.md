@@ -7,3 +7,4 @@ In sprint 1, we switched the main task for sprint 2 such as gathering training a
 - [ ] Complete the development of the AI model.
 - [ ] Work with the training and testing data and review formatting parameters.
 - [ ] Update the documentation for testing and training as well as development.
+- [ ] Complete all capstone deliverables.
