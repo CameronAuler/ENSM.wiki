@@ -8,3 +8,6 @@ In sprint 1, we switched the main task for sprint 2 such as gathering training a
 - [ ] Work with the training and testing data and review formatting parameters.
 - [ ] Update the documentation for testing and training as well as development.
 - [ ] Complete all capstone deliverables.
+
+Ubuntu ELK set up video:
+- [video](https://www.youtube.com/watch?v=ww_AQ5AOR0I)
