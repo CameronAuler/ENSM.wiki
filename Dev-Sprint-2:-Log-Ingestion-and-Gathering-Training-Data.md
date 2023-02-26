@@ -14,3 +14,6 @@ Ubuntu ELK set up video:
 
 ## AI Model Development
 The goal of this AI log analysis engine is not to analyze specific log parameters for indications of a threat. It is to analyze patterns and identify anomalies within them.
+
+## More data sets
+- [Data hub](https://github.com/logpai/loghub)
