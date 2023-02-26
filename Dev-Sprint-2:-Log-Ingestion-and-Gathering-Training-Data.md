@@ -11,3 +11,6 @@ In sprint 1, we switched the main task for sprint 2 such as gathering training a
 
 Ubuntu ELK set up video:
 - [video](https://www.youtube.com/watch?v=ww_AQ5AOR0I)
+
+## AI Model Development
+The goal of this AI log analysis engine is not to analyze specific log parameters for indications of a threat. It is to analyze patterns and identify anomalies within them.
