@@ -17,3 +17,4 @@ The goal of this AI log analysis engine is not to analyze specific log parameter
 
 ## More data sets
 - [Data hub](https://github.com/logpai/loghub)
+- [SEC Repo](https://www.secrepo.com/)
