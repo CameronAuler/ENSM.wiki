@@ -17,17 +17,32 @@ The goal of this AI log analysis engine is not to analyze specific log parameter
 
 ## def build_model():
 
-This function build_model() is used to define the architecture of the neural network. The function creates a new instance of a Sequential model and adds four dense layers to it. The input layer has 128 neurons and expects an input with 200 features. The activation function used in this layer is the LeakyReLU function, with an alpha value of 0.3. The subsequent three layers have 64, 32, and 1 neuron respectively, with the activation function set to LeakyReLU for the first two and the sigmoid function for the final layer.
+The build_model() function creates a neural network model using Keras library.
 
-The function then compiles the model using binary cross-entropy as the loss function, the Adam optimizer, and accuracy as the evaluation metric. Finally, the function returns the compiled model.
+First, the function initializes the model as a Sequential model, which means the layers of the model will be added sequentially. Then, the function adds layers to the model using the add() method of the Sequential object.
+
+The first layer added is a fully connected layer (Dense) with 128 neurons and an input dimension of 200. The activation function used for this layer is LeakyReLU, which is a variant of the Rectified Linear Unit (ReLU) activation function. The LeakyReLU function allows small negative input values to pass through, instead of setting them to zero as in the case of ReLU, which can help alleviate the dying ReLU problem.
+
+The second and third layers added are also fully connected layers (Dense) with 64 and 32 neurons, respectively. These layers also use the LeakyReLU activation function.
+
+The final layer is another fully connected layer with a single neuron and a sigmoid activation function. The sigmoid function is used to output a probability value between 0 and 1, which represents the likelihood of a log being an anomaly.
+
+After all the layers have been added to the model, the function compiles the model using the compile() method. The loss function used is binary_crossentropy, which is commonly used for binary classification problems. The optimizer used is adam, which is an optimization algorithm that adapts the learning rate during training. The accuracy metric is also specified to evaluate the performance of the model during training.
+
+Finally, the function returns the compiled model object.
 
 ## def load_data(filename):
 
-This function load_data(filename) is used to load and preprocess the log data. The function first reads the CSV file specified by the filename argument into a Pandas DataFrame. It then drops any rows with missing values, and removes unnecessary columns (timestamp, host, and message) from the DataFrame.
+The load_data function is used to load and preprocess log data from a CSV file. Here's what it does step by step:
 
-Next, the function uses the get_dummies() method from Pandas to convert categorical variables (level) into one-hot encoded features. The anomaly column is then separated from the DataFrame and stored as the labels.
-
-Finally, the function standardizes the feature values by subtracting the mean and dividing by the standard deviation of each column, and returns the features and labels as NumPy arrays.
+* It takes a filename as input.
+* It loads the log data from the CSV file into a pandas dataframe using the pd.read_csv() function.
+* It drops any rows that contain missing data using the dropna() function.
+* It drops the timestamp, host, and message columns from the dataframe since they are not relevant to the analysis using the drop() function.
+* It encodes the level column, which contains categorical variables, as one-hot encodings using the pd.get_dummies() function.
+* It splits the log data into features and labels. The features are all the columns in the dataframe except the anomaly column, which is the label column. The features and labels are stored in numpy arrays.
+* It normalizes the feature values to have zero mean and unit variance using the np.mean() and np.std() functions.
+Finally, the function returns the normalized features and labels as numpy arrays.
 
 ## def train_models(features, labels, epochs):
 
