@@ -60,6 +60,36 @@ The validation_split parameter is set to 0.2, which means that 20% of the traini
 
 Once the training is complete, the trained model is returned by the function. The trained model can then be used to make predictions on new data or to evaluate its performance using the evaluate() method.
 
+## def evaluate_model:
+
+The "evaluate_model" function takes a trained model, features, and labels as input and evaluates the accuracy of the model on the given data.
+
+It first uses the "model.evaluate" method to compute the loss value and the accuracy value for the provided features and labels. The "verbose" parameter is set to 0 to prevent the method from printing additional information during the evaluation. The second element of the returned tuple contains the accuracy value.
+
+The function then prints out the accuracy in percentage format using a formatted string.
+
+In summary, the "evaluate_model" function measures the performance of a trained model on a given dataset and reports the accuracy of the model.
+
+## def predict:
+
+The "predict" function is used to generate predictions on a given set of features using a trained model. The function takes two inputs: the trained model and the set of features to make predictions on.
+
+When making a prediction, the function first calls the "model.predict" method, passing in the features as an argument. This method computes the predicted probabilities for each input in the given features. In this case, the model is designed to predict a binary classification, so the output probabilities represent the likelihood that each input is classified as an anomaly.
+
+The function then returns the predicted probabilities as an output.
+
+After the model has generated predictions using the "predict" function, the code then uses these predictions to generate a report. The code loops through each predicted probability and checks if it is greater than a threshold of 0.5. If a predicted probability is greater than the threshold, it is considered an anomaly and its index is added to a list of anomalies. The code then prints out a report that lists the index of each anomaly and its associated predicted probability. If no anomalies are detected, the code simply prints out a message indicating that no anomalies were detected in the given dataset.
+
+## Important notes:
+
+In the context of this file, the features are the input data and the labels are the output data for a machine learning model. Specifically, the features are extracted from a log file and represent different attributes of each log message, such as the log level, thread, and logger. The labels indicate whether or not each log message is an anomaly.
+
+In the load_data function, the log file is loaded into a pandas dataframe, preprocessed, and relevant features are extracted. The categorical variables in the data are encoded as one-hot encodings, and the features are normalized to have zero mean and unit variance. The resulting features and labels are returned as numpy arrays.
+
+In the train_model function, a Keras neural network model is built using the build_model function, which specifies the architecture of the model. The model is then trained using the features and labels using the fit method, which takes the input data (features) and the output data (labels) as arguments, along with the number of epochs to train for, and other optional arguments like the batch size and validation split. During training, the model tries to learn a mapping between the features and the labels so that it can predict whether or not a given log message is an anomaly based on its attributes.
+
+Finally, the predict function is used to make predictions on the input data using the trained model. The output of the model is a probability between 0 and 1, indicating the likelihood that each log message is an anomaly. The anomalies list is then populated with the indices of the log messages that the model predicts to be anomalous, based on a threshold of 0.5 probability. The resulting list is then used to generate a report of anomalous log messages, if any exist.
+
 ## More data sets
 - [Data hub](https://github.com/logpai/loghub)
 - [SEC Repo](https://www.secrepo.com/)
