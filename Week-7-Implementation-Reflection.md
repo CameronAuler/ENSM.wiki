@@ -1,0 +1,3 @@
+For week seven, our main focus was to continue working on the development of the AI model and creating the Demo video/deliverables for sprint 2. Most of the work we did during this week, like every other week, was research because the deeper we dive into AI, the more questions arise. Most of our time developing the prototype that we had was researching Keras and there broader topics within ML that would be applicable to the problem we are trying to solve.
+
+In terms of problems we ran into, over the past couple of weeks, both Sam and I have been very busy and haven't been able to put as much time as we had hoped into this project, but we are still making significant progress and are well on our way to having a high-quality final product by the end of sprint 4.
