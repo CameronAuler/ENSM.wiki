@@ -1,2 +1,5 @@
 Sam:
-Week nine was a bit of a mess for me, I continued working on the AI model in keras, but my computer's motherboard died and I lost the most recent script progress. This setback is small and I am planning on having a meeting with Professor Tolstenko this week to help Cam and I polish it up and get it working properly. 
+Week nine was a bit of a mess for me, I continued working on the AI model in keras, but my computer's motherboard died and I lost the most recent script progress. This setback is small and I am planning on having a meeting with Professor Tolstenko this week to help Cam and I polish it up and get it working properly.
+
+Cam:
+This week I focussed on more Keras research. I specifically concentrated on anomaly detection and how to implement it using the Keras framework. The pattern identification model will allow us to apply a general analysis model to every log element while minimizing the number of decision parameters/nodes that need to be implemented. This makes our model more efficient because it has fewer processes to run. I did not run into any significant problems this week since I was researching methodologies. We are making excellent progress and our model is becoming a well-developed tool.
