@@ -1,0 +1,2 @@
+Sam:
+Week nine was a bit of a mess for me, I continued working on the AI model in keras, but my computer's motherboard died and I lost the most recent script progress. This setback is small and I am planning on having a meeting with Professor Tolstenko this week to help Cam and I polish it up and get it working properly. 
