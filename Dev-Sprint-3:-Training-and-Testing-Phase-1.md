@@ -7,3 +7,23 @@ In this sprint, we will be working on getting our model working and making sure 
 - [ ] Create a functioning anomaly detection model
 - [ ] Create an interface for the user
 - [ ] Make a first prototype for the ENSM tool
+
+## Research
+
+To use XGBoost for anomaly detection in computer log data, you can follow these steps:
+
+Preprocess the data: Clean and preprocess the computer log data by converting it into numerical features suitable for input into the XGBoost model.
+
+Split the data: Split the preprocessed data into training, validation, and test sets. The training set will be used to train the XGBoost model, while the validation set will be used to evaluate its performance during training. The test set will be used to evaluate the final performance of the model.
+
+Define the XGBoost model: In Python, you can use the XGBoost library to define the XGBoost model. The XGBoost algorithm consists of multiple decision trees, where each tree is built to predict the target variable. You can customize the hyperparameters of the XGBoost model to optimize its performance on the given dataset.
+
+Train the XGBoost model: Train the XGBoost model using the training data. During training, the model tries to minimize the loss function, which is a measure of the difference between the predicted and actual target values.
+
+Evaluate the model: Evaluate the performance of the XGBoost model on the validation set. You can use various evaluation metrics such as precision, recall, and F1-score to measure the performance of the model.
+
+Test the model: Once the model is trained and evaluated, test it on the test set to measure its performance on unseen data.
+
+Identify anomalies: Use the trained XGBoost model to identify anomalies in the computer log data. Anomalies can be identified by detecting data with high prediction error or data that deviates significantly from the expected patterns.
+
+In summary, XGBoost is a powerful algorithm that can be used for anomaly detection in computer log data. You can preprocess the data, split it into training, validation, and test sets, define the XGBoost model, train and evaluate the model, and then use it to identify anomalies in the data.
