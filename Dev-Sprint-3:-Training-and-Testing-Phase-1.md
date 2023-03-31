@@ -10,7 +10,7 @@ In this sprint, we will be working on getting our model working and making sure 
 
 ## Research
 
-To use XGBoost for anomaly detection in computer log data, you can follow these steps:
+To use XGBoost for anomaly detection in computer log data, we follow these steps:
 
 1. Preprocess the data: Clean and preprocess the computer log data by converting it into numerical features suitable for input into the XGBoost model.
 
