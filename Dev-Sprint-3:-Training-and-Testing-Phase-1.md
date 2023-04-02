@@ -57,30 +57,30 @@ Changes in mac address for a specific host
 
 ### Anomaly Detection Using Isolation Forests
 
-[How To Use Isolation Forest Machine Learning Algorithm For Outlier Detection Using Python](https://www.youtube.com/watch?v=R_4bFnNHqNY)
-[Isolation Forest for Outlier Detection within Python](https://www.youtube.com/watch?v=O9VvmWj-JAk)
-[Anomaly Detection with Isolation Forest ❌Unsupervised Machine Learning with Python](https://www.youtube.com/watch?v=TP3wdwD8JVY)
-[Find Outliers with Python- 4 Simple Ways](https://www.youtube.com/watch?v=NEuU1gaUyww)
-[How To Use Isolation Forest Machine Learning Algorithm For Outlier Detection Using Python](https://www.youtube.com/watch?v=R_4bFnNHqNY)
-[Neural Prophet Anomaly Detection Predictive Maintenance | Python](https://www.youtube.com/watch?v=0Vyl4LdIzjw)
+- [How To Use Isolation Forest Machine Learning Algorithm For Outlier Detection Using Python](https://www.youtube.com/watch?v=R_4bFnNHqNY)
+- [Isolation Forest for Outlier Detection within Python](https://www.youtube.com/watch?v=O9VvmWj-JAk)
+- [Anomaly Detection with Isolation Forest ❌Unsupervised Machine Learning with Python](https://www.youtube.com/watch?v=TP3wdwD8JVY)
+- [Find Outliers with Python- 4 Simple Ways](https://www.youtube.com/watch?v=NEuU1gaUyww)
+- [How To Use Isolation Forest Machine Learning Algorithm For Outlier Detection Using Python](https://www.youtube.com/watch?v=R_4bFnNHqNY)
+- [Neural Prophet Anomaly Detection Predictive Maintenance | Python](https://www.youtube.com/watch?v=0Vyl4LdIzjw)
 
 
 ### Data Analysis
-[Exploratory Data Analysis with Pandas Python 2023](https://www.youtube.com/watch?v=xi0vhXFPegw)
+- [Exploratory Data Analysis with Pandas Python 2023](https://www.youtube.com/watch?v=xi0vhXFPegw)
 
 
 ### Data Visualization
 
-[7 Python Data Visualization Libraries in 15 minutes](https://www.youtube.com/watch?v=4O_o53ag3ag)
-[Intro to Data Analysis / Visualization with Python, Matplotlib and Pandas | Matplotlib Tutorial](https://www.youtube.com/watch?v=a9UrKTVEeZA)
+- [7 Python Data Visualization Libraries in 15 minutes](https://www.youtube.com/watch?v=4O_o53ag3ag)
+- [Intro to Data Analysis / Visualization with Python, Matplotlib and Pandas | Matplotlib Tutorial](https://www.youtube.com/watch?v=a9UrKTVEeZA)
 
 
 ### XGBoost
 
-[How to train XGBoost models in Python](https://www.youtube.com/watch?v=aLOQD66Sj0g)
-[XGBoost Model in Python | Tutorial | Machine Learning](https://www.youtube.com/watch?v=ap2SS0-XPcE)
-[XGBoost in Python from Start to Finish](https://www.youtube.com/watch?v=GrJP9FLV3FE)
-[Time Series Forecasting with XGBoost - Use python and machine learning to predict energy consumption](https://www.youtube.com/watch?v=vV12dGe_Fho)
-[Time Series Forecasting with XGBoost - Advanced Methods](https://www.youtube.com/watch?v=z3ZnOW-S550)
-[Gradient Descent From Scratch In Python](https://www.youtube.com/watch?v=-cs5D91eBLE)
-[Used Car Price Prediction | XGBoost | Python | Plotly | Machine Learning](https://www.youtube.com/watch?v=fS5omWj--jw)
+- [How to train XGBoost models in Python](https://www.youtube.com/watch?v=aLOQD66Sj0g)
+- [XGBoost Model in Python | Tutorial | Machine Learning](https://www.youtube.com/watch?v=ap2SS0-XPcE)
+- [XGBoost in Python from Start to Finish](https://www.youtube.com/watch?v=GrJP9FLV3FE)
+- [Time Series Forecasting with XGBoost - Use python and machine learning to predict energy consumption](https://www.youtube.com/watch?v=vV12dGe_Fho)
+- [Time Series Forecasting with XGBoost - Advanced Methods](https://www.youtube.com/watch?v=z3ZnOW-S550)
+- [Gradient Descent From Scratch In Python](https://www.youtube.com/watch?v=-cs5D91eBLE)
+- [Used Car Price Prediction | XGBoost | Python | Plotly | Machine Learning](https://www.youtube.com/watch?v=fS5omWj--jw)
