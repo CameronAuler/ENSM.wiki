@@ -52,7 +52,7 @@ Changes in mac address for a specific host
 
 ### Standard Anomaly Detection
 
-[Anomaly Detection For Time Series Data in Python](https://www.youtube.com/watch?v=T5wB7pk3CUc)
+- [Anomaly Detection For Time Series Data in Python](https://www.youtube.com/watch?v=T5wB7pk3CUc)
 
 
 ### Anomaly Detection Using Isolation Forests
