@@ -8,6 +8,10 @@ In this sprint, we will be working on getting our model working and making sure 
 - [ ] Create an interface for the user
 - [ ] Make a first prototype for the ENSM tool
 
+## What Was Accomplished
+During this sprint, we tested multiple AI models and corresponding algorithms that we thought would work for anomaly detection within log data. However, we realized part of the way through the sprint that we were looking at anomaly detection inefficiently. Our original plan was to take the data from log fields that were common amongst most logs such as the time stamp, original host IP, destination IP, and MAC address, and identify patterns and outliers within that data.
+
+[main.py data preprocessing script](https://github.com/CameronAuler/ENSM/blob/4ba19c091e2aab174d974b4c306dffd5b1471223/Code/ENSM/main.py)
 
 ## XGBoost Research
 
