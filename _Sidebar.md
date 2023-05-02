@@ -48,14 +48,6 @@
 - [[ Ethical Concerns ]]
 - [[ Legal Concerns ]]
 
-### Design
-- [[ ENSM Structure ]]
-
-# [[ Testing Environment ]]
-- [[ Networking ]]
-- [[ pfSense Firewall ]]
-- [[ Wireguard ]]
-
 # [[ Pipeline Configuration ]]
 - [[ Beats ]]
 - [[ Logstash ]]
