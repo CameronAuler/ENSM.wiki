@@ -1,1 +1,0 @@
-- [Wireguard Playlist](https://www.youtube.com/playlist?list=PLWLUNmxwZ_pHs-3-dYQ6a31si3T37RUBa)
