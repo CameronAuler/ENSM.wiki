@@ -13,4 +13,4 @@ Much like Elasticsearch, ENSM gets passed logs/network data from hosts on a netw
 ## More About ENSM
 | ENSM Website | ENSM Development Updates | Abstract, Problem, and Purpose | Capstone Deliverables |
 | ------------ | ------------------------ | ------------------------------ | --------------------- |
-| [cameronauler.github.io/ENSM](https://cameronauler.github.io/ENSM/)| [ENSM Dev Docs Drive](https://drive.google.com/drive/folders/1ptprQYXLXv0Hl2C37Sg_OUhTjtzg9hfi?usp=sharing) | [[ Abstract, Problem, and Purpose ]] | [[ Capstone Deliverables ]] |
+| [cameronauler.github.io/ENSM](https://cameronauler.github.io/ENSM/)| [ENSM Dev Docs Drive](https://drive.google.com/drive/folders/1ptprQYXLXv0Hl2C37Sg_OUhTjtzg9hfi?usp=sharing) | [[ Abstract, Problem, and Purpose ]] | [Capstone Deliverables](https://drive.google.com/drive/folders/1PKNqttQb4x5IDNWfISRsFvL-UqyDGhf6?usp=sharing) |
