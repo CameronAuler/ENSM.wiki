@@ -55,11 +55,3 @@
 # [[ Development ]]
 - [[ Neural Networks ]]
 - [[ PyTorch ]]
-
-# [[ Training and Testing ]]
-- [[ Training ]]
-- [[ Testing ]]
-
-# [[ UI ]]
-
-# [[ Documentation ]]
